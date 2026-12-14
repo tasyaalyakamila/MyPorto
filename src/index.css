@@ -2,35 +2,150 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer utilities {
-  .text-stroke-gold {
-    -webkit-text-stroke: 1.5px #f2a922;
-    color: transparent;
+@layer base {
+  html {
+    scroll-behavior: auto;
+    background-color: #fbf8f3;
+    color: #3d281e;
   }
-  .text-stroke-gold-thin {
-    -webkit-text-stroke: 1px #d98f12;
-    color: transparent;
-  }
-  .text-stroke-cream {
-    -webkit-text-stroke: 1px #f5eee6;
-    color: transparent;
+
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    overflow-x: hidden;
   }
 }
 
-/* Custom smooth styling */
-html {
-  scroll-behavior: smooth;
+/* Multi-layered ambient shadows inspired by high-craft light-mode editorial UI */
+.soft-card-shadow {
+  box-shadow:
+    0 64px 42px rgba(61, 40, 30, 0.03),
+    0 32px 28px rgba(61, 40, 30, 0.05),
+    0 12px 18px rgba(61, 40, 30, 0.06),
+    0 2px 8px rgba(61, 40, 30, 0.04);
+  transition: box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  background-color: #f5eee6;
+.soft-card-shadow:hover {
+  box-shadow:
+    0 80px 56px rgba(61, 40, 30, 0.05),
+    0 40px 36px rgba(61, 40, 30, 0.08),
+    0 16px 24px rgba(61, 40, 30, 0.08),
+    0 4px 12px rgba(200, 90, 112, 0.08);
 }
 
-h1, h2, h3, .font-serif-vintage {
-  font-family: 'Playfair Display', Georgia, serif;
+.soft-tabbar-shadow {
+  box-shadow:
+    0 28px 32px rgba(61, 40, 30, 0.06),
+    0 12px 18px rgba(61, 40, 30, 0.07),
+    0 2px 8px rgba(61, 40, 30, 0.05);
 }
 
-.font-script {
-  font-family: 'Marck Script', cursive;
+/* 3D Hinged Dossier Folder Mechanics */
+.dossier-folder {
+  --px: 0;
+  --py: 0;
+  perspective: 1400px;
+}
+
+.dossier-body {
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: rotateX(calc(var(--py) * -5deg)) rotateY(calc(var(--px) * 6deg));
+}
+
+.dossier-sheet {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dossier-folder:hover .dossier-sheet-back {
+  transform: translateY(-18px) rotate(-3deg);
+}
+
+.dossier-folder:hover .dossier-sheet-front {
+  transform: translateY(-26px) rotate(2.5deg);
+}
+
+.dossier-front {
+  transform-origin: bottom center;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dossier-folder:hover .dossier-front {
+  transform: perspective(800px) rotateX(-11deg);
+}
+
+.dossier-spec {
+  background: radial-gradient(
+    240px 180px at calc(50% + var(--px) * 42%) calc(30% + var(--py) * 38%),
+    rgba(255, 255, 255, 0.55),
+    rgba(255, 255, 255, 0) 70%
+  );
+  pointer-events: none;
+}
+
+/* Marquee Animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee.paused {
+  animation-play-state: paused;
+}
+
+/* Pastel vertical stripe pattern (from editorial scrapbook inspiration) */
+.stripe-pastel-bg {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #e7eff9 0px,
+    #e7eff9 18px,
+    #fbf8f3 18px,
+    #fbf8f3 36px
+  );
+}
+
+/* Scalloped Postage Stamp Edge */
+.stamp-frame {
+  background: radial-gradient(circle at 0 50%, transparent 6px, #fbf8f3 6.5px) left center / 100% 18px repeat-y,
+    radial-gradient(circle at 100% 50%, transparent 6px, #fbf8f3 6.5px) right center / 100% 18px repeat-y;
+}
+
+/* Custom subtle scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(61, 40, 30, 0.05);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(200, 90, 112, 0.35);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 90, 112, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  .dossier-body,
+  .dossier-sheet,
+  .dossier-front {
+    transition: none;
+  }
 }

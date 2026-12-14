@@ -7,21 +7,27 @@ export default {
   theme: {
     extend: {
       colors: {
-        vintageGreen: '#263d2e',
-        vintageGreenDark: '#1a2c21',
-        vintageCream: '#f5eee6',
-        vintageCreamDark: '#ebe1d5',
-        vintageMustard: '#f2a922',
-        vintageMustardDark: '#d98f12',
-        vintageTerracotta: '#cf633a',
-        vintageRust: '#b8522b',
+        ivory: '#fbf8f3',
+        cream: '#f4ede2',
+        espresso: '#3d281e',
+        espressoDeep: '#241610',
+        inkMuted: '#6e5a4f',
+        mist: '#e5dacb',
+        softPink: '#f4c7d0',
+        blush: '#fae6ea',
+        roseAccent: '#c85a70',
+        roseDeep: '#a94459',
+        powderBlue: '#bcd2ec',
+        skyMist: '#e7eff9',
+        butterYellow: '#f5ecb8',
+        kraft: '#d9cbb8',
       },
       fontFamily: {
         serif: ['"Playfair Display"', 'Georgia', 'serif'],
-        display: ['"Abril Fatface"', '"Playfair Display"', 'serif'],
-        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-      }
+        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+      },
     },
   },
   plugins: [],
-}
+};
