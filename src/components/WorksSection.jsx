@@ -61,8 +61,8 @@ export default function WorksSection({ lang, activeFilter, setActiveFilter }) {
           </motion.h2>
           <p className="mx-auto mt-3 max-w-xl text-sm text-cream/80 sm:text-base">
             {lang === 'id'
-              ? 'Kumpulan inovasi pembelajaran, karya ber-HKI, prestasi PKM-VGK, kampanye konten Google Gemini, hingga pengalaman MC & moderator.'
-              : 'A curated archive of learning innovations, HKI-registered works, PKM-VGK achievements, Google Gemini campaigns, and MC/moderator highlights.'}
+              ? 'Karya inovasi pembelajaran, HKI, PKM-VGK, konten Google Gemini, dan pengalaman MC & moderator.'
+              : 'Learning innovations, HKI, PKM-VGK, Google Gemini content, and MC/moderator highlights.'}
           </p>
         </div>
         {/* Seamless gradient dissolve back into ivory */}

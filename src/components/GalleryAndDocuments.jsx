@@ -45,16 +45,16 @@ export default function GalleryAndDocuments({ lang }) {
 
   return (
     <>
-      {/* Scattered Polaroid Scrapbook Gallery */}
+      {/* Polaroid Gallery */}
       <section id="gallery" className="relative overflow-hidden bg-ivory py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="font-mono text-xs font-semibold uppercase tracking-widest text-roseAccent">
-                {lang === 'id' ? 'Dokumentasi & Momen' : 'Moments & Highlights'}
+                {lang === 'id' ? 'Dokumentasi' : 'Snapshots'}
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
-                {lang === 'id' ? 'Galeri ' : 'Scrapbook '}
+                {lang === 'id' ? 'Galeri ' : 'Activity '}
                 <span className="italic font-semibold text-roseAccent">
                   {lang === 'id' ? 'Kegiatan' : 'Gallery'}
                 </span>
@@ -62,8 +62,8 @@ export default function GalleryAndDocuments({ lang }) {
             </div>
             <p className="max-w-md text-sm text-inkMuted">
               {lang === 'id'
-                ? 'Rekaman momen akademik, penghargaan nasional, kampus UPI, dan gaya konten @tsyalykmla.'
-                : 'Snapshots from national awards, Beasiswa Unggulan, UPI campus life, and @tsyalykmla.'}
+                ? 'Momen lomba nasional, Beasiswa Unggulan, kegiatan kampus UPI, dan konten.'
+                : 'Moments from national competitions, Beasiswa Unggulan, UPI, and content shoots.'}
             </p>
           </div>
 
@@ -95,7 +95,7 @@ export default function GalleryAndDocuments({ lang }) {
                     <p className="text-[11px] text-inkMuted">{slot.caption}</p>
                   </div>
                   <span className="font-mono text-[10px] font-semibold text-roseAccent">
-                    FIG.{slot.slotNumber}
+                    #{slot.slotNumber}
                   </span>
                 </div>
               </motion.div>
@@ -111,41 +111,37 @@ export default function GalleryAndDocuments({ lang }) {
             <Quote className="mx-auto h-6 w-6 text-roseAccent" />
             <p className="mt-4 font-serif text-lg italic leading-relaxed text-espresso sm:text-2xl">
               {lang === 'id'
-                ? '“Sains memberi kita ketelitian berpikir, teknologi AI mempercepat inovasi, dan cerita yang jujur membuat keduanya bermakna bagi banyak orang.”'
-                : '“Science gives us rigor, AI accelerates innovation, and honest storytelling makes both meaningful to people.”'}
+                ? '“Belajar hal baru, berbagi lewat konten yang jujur, dan bertumbuh bareng komunitas.”'
+                : '“Keep learning, share through honest content, and grow together with the community.”'}
             </p>
             <p className="mt-4 font-mono text-xs font-bold uppercase tracking-widest text-roseAccent">
-              — TASYA ALYA KAMILA · @TSYALYKMLA
+              — TASYA ALYA KAMILA
             </p>
           </div>
         </div>
       </section>
 
-      {/* Grouped Certificates Section */}
+      {/* Grouped Certificates Section (Individual Links!) */}
       <section id="certificates" className="bg-ivory py-20 border-b border-mist">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="font-mono text-xs font-semibold uppercase tracking-widest text-roseAccent">
-                {lang === 'id' ? 'Arsip Terkelompok' : 'Categorized Archive'}
+                {lang === 'id' ? 'Sertifikat' : 'Credentials'}
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
                 {lang === 'id' ? 'Sertifikat & ' : 'Certificates & '}
                 <span className="italic font-semibold text-roseAccent">
-                  {lang === 'id' ? 'Rekognisi' : 'Credentials'}
+                  {lang === 'id' ? 'Penghargaan' : 'Awards'}
                 </span>
               </h2>
             </div>
 
-            <a
-              href={PORTFOLIO_DATA.profile.links.certificatesDrive}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex w-fit items-center gap-2 rounded-full border border-mist bg-white px-4 py-2 text-xs font-semibold text-espresso soft-tabbar-shadow transition-colors hover:border-softPink hover:bg-blush/50"
-            >
-              <span>{lang === 'id' ? 'Buka Folder Google Drive' : 'Open Google Drive Folder'}</span>
-              <ExternalLink className="h-3.5 w-3.5 text-roseAccent" />
-            </a>
+            <p className="text-xs text-inkMuted">
+              {lang === 'id'
+                ? 'Klik setiap kartu untuk membuka file sertifikatnya langsung.'
+                : 'Click any card to open its individual certificate file.'}
+            </p>
           </div>
 
           {/* Filter Pills */}
@@ -175,14 +171,18 @@ export default function GalleryAndDocuments({ lang }) {
               {certs.map((cert) => {
                 const Icon = CERT_ICON[cert.category];
                 return (
-                  <motion.div
+                  <motion.a
                     key={cert.id}
+                    href={cert.url}
+                    target="_blank"
+                    rel="noreferrer"
                     layout
                     initial={{ opacity: 0, y: 12 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.96 }}
+                    whileHover={{ y: -4 }}
                     transition={{ duration: 0.25 }}
-                    className="rounded-2xl border border-mist bg-white p-5 soft-card-shadow flex flex-col justify-between"
+                    className="group rounded-2xl border border-mist bg-white p-5 soft-card-shadow flex flex-col justify-between hover:border-softPink"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
@@ -197,26 +197,19 @@ export default function GalleryAndDocuments({ lang }) {
                         <span className="font-mono text-[11px] text-inkMuted">{cert.date}</span>
                       </div>
 
-                      <h3 className="mt-3 font-serif text-base font-bold leading-snug text-espresso">
+                      <h3 className="mt-3 font-serif text-base font-bold leading-snug text-espresso group-hover:text-roseAccent transition-colors">
                         {cert.title}
                       </h3>
                       <p className="mt-1 text-xs text-inkMuted">{cert.issuer}</p>
                     </div>
 
                     <div className="mt-4 flex items-center justify-between border-t border-mist/70 pt-3">
-                      <span className="truncate font-mono text-[10px] text-inkMuted max-w-[190px]">
-                        {cert.file}
+                      <span className="text-[11px] font-semibold text-roseAccent inline-flex items-center gap-1">
+                        {lang === 'id' ? 'Lihat Sertifikat' : 'View Certificate'}
+                        <ExternalLink className="h-3 w-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
-                      <a
-                        href={PORTFOLIO_DATA.profile.links.certificatesDrive}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex items-center gap-1 text-[11px] font-bold text-roseAccent hover:underline"
-                      >
-                        Drive ↗
-                      </a>
                     </div>
-                  </motion.div>
+                  </motion.a>
                 );
               })}
             </AnimatePresence>
@@ -228,7 +221,7 @@ export default function GalleryAndDocuments({ lang }) {
       <section id="documents" className="bg-ivory py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-roseAccent">
-            {lang === 'id' ? 'Dokumen Resmi' : 'Official Documents'}
+            {lang === 'id' ? 'Dokumen' : 'Documents'}
           </p>
           <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
             CV &amp; <span className="italic font-semibold text-roseAccent">Media Kit</span>
@@ -242,8 +235,8 @@ export default function GalleryAndDocuments({ lang }) {
                 </h3>
                 <p className="mt-1 text-sm text-inkMuted">
                   {lang === 'id'
-                    ? 'Ringkasan pendidikan, Google Student Ambassador, Beasiswa Unggulan, PKM-VGK, HKI & pengalaman organisasi.'
-                    : 'Summary of education, Google Student Ambassador, Beasiswa Unggulan, PKM-VGK, HKI & leadership.'}
+                    ? 'Ringkasan pendidikan, prestasi, dan pengalaman organisasi.'
+                    : 'Summary of education, awards, and organization experience.'}
                 </p>
               </div>
               <div className="flex flex-wrap gap-2.5">
@@ -274,8 +267,8 @@ export default function GalleryAndDocuments({ lang }) {
                 </h3>
                 <p className="mt-1 text-sm text-inkMuted">
                   {lang === 'id'
-                    ? 'Profil audiens @tsyalykmla (3.4K+), layanan Reels/UGC, serta paket MC/Moderator & Workshop.'
-                    : '@tsyalykmla audience profile (3.4K+), Reels/UGC services, and MC/Moderator & Workshop packages.'}
+                    ? 'Profil @tsyalykmla (3.4K+), layanan Reels/UGC, dan MC/Moderator.'
+                    : '@tsyalykmla profile (3.4K+), Reels/UGC services, and MC/Moderator.'}
                 </p>
               </div>
               <a

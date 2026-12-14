@@ -8,6 +8,7 @@ import WorksSection from './components/WorksSection';
 import JourneySection from './components/JourneySection';
 import GalleryAndDocuments from './components/GalleryAndDocuments';
 import ContactFooter from './components/ContactFooter';
+import MusicPlayer from './components/MusicPlayer';
 
 const SECTION_IDS = ['hero', 'services', 'works', 'journey', 'gallery', 'certificates', 'contact'];
 
@@ -84,6 +85,7 @@ export default function App() {
           <GalleryAndDocuments lang={lang} />
           <ContactFooter lang={lang} onNavigate={scrollToSection} />
         </main>
+        <MusicPlayer lang={lang} />
       </div>
     </MotionConfig>
   );

@@ -1,19 +1,16 @@
-import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Sparkles, FileText, Pause, Play } from 'lucide-react';
+import { ArrowUpRight, FileText } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 import TopographyCanvas from './TopographyCanvas';
 
 export default function Hero({ lang, onNavigate }) {
-  const [marqueePaused, setMarqueePaused] = useState(false);
   const t = PORTFOLIO_DATA.hero[lang];
   const metrics = PORTFOLIO_DATA.metrics[lang];
-  const marqueeItems = [...PORTFOLIO_DATA.hero.marquee, ...PORTFOLIO_DATA.hero.marquee];
 
   return (
     <section
       id="hero"
-      className="relative overflow-hidden bg-ivory pt-28 pb-10 sm:pt-32 sm:pb-14"
+      className="relative overflow-hidden bg-ivory pt-28 pb-16 sm:pt-32 sm:pb-20"
     >
       <TopographyCanvas variant="light" />
 
@@ -36,12 +33,7 @@ export default function Hero({ lang, onNavigate }) {
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-7"
           >
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-softPink bg-blush/80 px-3.5 py-1.5 font-mono text-[11px] font-semibold tracking-wider text-espresso">
-              <Sparkles className="h-3.5 w-3.5 text-roseAccent" />
-              <span>{t.eyebrow}</span>
-            </div>
-
-            <h1 className="font-serif text-4xl font-bold leading-[1.08] tracking-tight text-espresso sm:text-5xl lg:text-6xl">
+            <h1 className="font-serif text-4xl font-bold leading-[1.1] tracking-tight text-espresso sm:text-5xl lg:text-6xl">
               {t.headlineStart}{' '}
               <span className="italic font-semibold text-roseAccent">{t.headlineItalic1}</span>{' '}
               {t.headlineMid}{' '}
@@ -100,10 +92,11 @@ export default function Hero({ lang, onNavigate }) {
           <motion.div
             initial={{ opacity: 0, y: 24, rotate: 2 }}
             animate={{ opacity: 1, y: 0, rotate: 1.5 }}
+            whileHover={{ rotate: 0, scale: 1.01 }}
             transition={{ duration: 0.75, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
             className="relative mx-auto w-full max-w-sm lg:col-span-5"
           >
-            {/* Decorative pastel envelope / sticky note behind portrait */}
+            {/* Decorative pastel card behind portrait */}
             <div
               aria-hidden="true"
               className="absolute -top-5 -left-5 h-32 w-40 -rotate-6 rounded-2xl border border-powderBlue bg-skyMist/90 p-3 shadow-sm"
@@ -115,42 +108,26 @@ export default function Hero({ lang, onNavigate }) {
             {/* Soft pink washi tape */}
             <div
               aria-hidden="true"
-              className="absolute -top-3 left-1/2 z-20 h-6 w-24 -translate-x-1/2 -rotate-2 rounded-sm bg-softPink/85 backdrop-blur-xs shadow-sm"
+              className="absolute -top-3 left-1/2 z-20 h-6 w-24 -translate-x-1/2 -rotate-2 rounded-sm bg-softPink/85 shadow-sm"
             />
 
             {/* Main Polaroid Card */}
-            <div className="relative z-10 rounded-3xl border border-mist bg-white p-4 pb-5 soft-card-shadow">
+            <div className="relative z-10 rounded-3xl border border-mist bg-white p-4 soft-card-shadow">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-mist/70 bg-cream">
                 <img
                   src={PORTFOLIO_DATA.profile.heroPhoto}
                   alt="Tasya Alya Kamila"
                   className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
                 />
-                {/* Soft bottom scrim for floating badge legibility */}
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-espressoDeep/65 via-espressoDeep/20 to-transparent" />
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-espressoDeep/60 via-espressoDeep/15 to-transparent" />
 
-                {/* Floating badge */}
-                <div className="absolute bottom-3 left-3 right-3 rounded-xl border border-white/60 bg-ivory/90 px-3 py-2 backdrop-blur-md text-left shadow-sm">
-                  <p className="text-[11px] font-bold text-espresso">
-                    Google Student Ambassador ’26
-                  </p>
-                  <p className="text-[10px] text-inkMuted">
-                    Beasiswa Unggulan ’25 · Pendidikan Kimia UPI
+                {/* Clean name-only badge */}
+                <div className="absolute bottom-3 left-3 right-3 rounded-xl border border-white/60 bg-ivory/90 px-3.5 py-2.5 backdrop-blur-md text-left shadow-sm">
+                  <p className="font-serif text-sm font-bold text-espresso">
+                    Tasya Alya Kamila
                   </p>
                 </div>
               </div>
-
-              <div className="mt-3 flex items-center justify-between px-1">
-                <span className="font-mono text-[11px] text-inkMuted">{t.photoCaption}</span>
-                <span className="h-3 w-3 rounded-full bg-softPink ring-4 ring-blush" />
-              </div>
-            </div>
-
-            {/* Butter-yellow stamp badge */}
-            <div className="absolute -right-3 -bottom-4 z-20 rotate-6 rounded-2xl border border-mist bg-butterYellow px-3.5 py-2 shadow-md">
-              <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-espresso">
-                EST. 2025 · UPI
-              </p>
             </div>
           </motion.div>
         </div>
@@ -174,46 +151,11 @@ export default function Hero({ lang, onNavigate }) {
               }`}
             >
               <p className="font-serif text-2xl font-bold text-espresso sm:text-3xl">{m.value}</p>
-              <p className="mt-1 text-xs font-bold text-espresso">{m.label}</p>
+              <p className="mt-1 text-xs font-semibold text-espresso">{m.label}</p>
               <p className="mt-0.5 text-[11px] text-inkMuted">{m.sub}</p>
             </div>
           ))}
         </motion.div>
-      </div>
-
-      {/* Marquee Strip */}
-      <div className="relative z-10 mt-12 border-y border-mist bg-cream/85 py-3">
-        <div className="overflow-hidden">
-          <div className={`animate-marquee items-center gap-8 ${marqueePaused ? 'paused' : ''}`}>
-            {marqueeItems.map((item, i) => (
-              <span
-                key={`${item}-${i}`}
-                className="inline-flex items-center gap-4 whitespace-nowrap font-mono text-xs font-semibold tracking-widest text-espresso"
-              >
-                <span className="text-roseAccent">✦</span>
-                <span>{item}</span>
-              </span>
-            ))}
-          </div>
-        </div>
-        <div className="mx-auto mt-2 flex max-w-6xl justify-end px-4 sm:px-6">
-          <button
-            type="button"
-            onClick={() => setMarqueePaused((p) => !p)}
-            className="inline-flex items-center gap-1.5 rounded-full border border-mist bg-white/80 px-2.5 py-1 text-[10px] font-semibold text-inkMuted transition-colors hover:text-espresso"
-          >
-            {marqueePaused ? <Play className="h-3 w-3" /> : <Pause className="h-3 w-3" />}
-            <span>
-              {marqueePaused
-                ? lang === 'id'
-                  ? 'Lanjutkan gerakan'
-                  : 'Resume motion'
-                : lang === 'id'
-                ? 'Jeda gerakan'
-                : 'Pause motion'}
-            </span>
-          </button>
-        </div>
       </div>
     </section>
   );

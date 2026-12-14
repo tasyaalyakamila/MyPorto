@@ -53,29 +53,29 @@ export default function DossierFolders({ lang, onSelectCategory }) {
   };
 
   return (
-    <section id="services" className="relative bg-ivory py-20 sm:py-24">
+    <section id="services" className="relative bg-ivory py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-widest text-roseAccent">
-              {lang === 'id' ? 'Bidang Fokus & Layanan' : 'Focus Areas & Services'}
+              {lang === 'id' ? 'Layanan & Fokus' : 'Services & Focus'}
             </p>
             <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
-              {lang === 'id' ? 'Cara aku ' : 'How I '}
+              {lang === 'id' ? 'Yang Biasa ' : 'What I '}
               <span className="italic font-semibold text-roseAccent">
-                {lang === 'id' ? 'berkarya & berkolaborasi' : 'create & collaborate'}
+                {lang === 'id' ? 'Aku Kerjakan' : 'Work On'}
               </span>
             </h2>
           </div>
           <p className="max-w-md text-sm text-inkMuted">
             {lang === 'id'
-              ? 'Arahkan kursor atau klik folder arsip di bawah untuk langsung melihat karya terkait.'
-              : 'Hover or click any dossier folder below to jump straight to related works.'}
+              ? 'Klik salah satu folder untuk melihat karya dan pengalamannya.'
+              : 'Click any folder to jump straight to related projects.'}
           </p>
         </div>
 
         {/* 4 Interactive 3D Dossier Folders */}
-        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {PORTFOLIO_DATA.folders.map((folder, index) => {
             const tone = TONE_CLASSES[folder.tone];
             return (
@@ -92,18 +92,15 @@ export default function DossierFolders({ lang, onSelectCategory }) {
                 className="dossier-folder group relative text-left pt-6 focus:outline-none"
               >
                 <div className="dossier-body relative">
-                  {/* Folder Tab */}
                   <div
                     className={`inline-flex items-center rounded-t-xl border border-b-0 px-3.5 py-1 font-mono text-[10px] font-bold tracking-wider ${tone.tab}`}
                   >
                     {folder.code}
                   </div>
 
-                  {/* Back Plate */}
                   <div
                     className={`relative h-56 rounded-b-3xl rounded-tr-3xl border p-4 ${tone.back}`}
                   >
-                    {/* Inner Peeking Sheets */}
                     <div
                       className={`dossier-sheet dossier-sheet-back absolute left-4 right-4 top-3 h-24 rounded-xl border p-3 shadow-sm ${tone.sheet2}`}
                     >
@@ -119,7 +116,6 @@ export default function DossierFolders({ lang, onSelectCategory }) {
                       <div className="mt-1.5 h-1.5 w-16 rounded-full bg-espresso/10" />
                     </div>
 
-                    {/* Hinged Front Cover */}
                     <div
                       className={`dossier-front absolute inset-x-0 bottom-0 top-14 flex flex-col justify-between overflow-hidden rounded-3xl border p-4 soft-card-shadow ${tone.front}`}
                     >
