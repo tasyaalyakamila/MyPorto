@@ -9,7 +9,7 @@ import JourneySection from './components/JourneySection';
 import GalleryAndDocuments from './components/GalleryAndDocuments';
 import ContactFooter from './components/ContactFooter';
 
-const SECTION_IDS = ['hero', 'services', 'works', 'journey', 'gallery', 'contact'];
+const SECTION_IDS = ['hero', 'services', 'works', 'journey', 'gallery', 'certificates', 'contact'];
 
 export default function App() {
   const [lang, setLang] = useState('id');

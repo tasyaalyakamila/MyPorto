@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Sparkles, FileText, Pause, Play, Camera } from 'lucide-react';
+import { ArrowUpRight, Sparkles, FileText, Pause, Play } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 import TopographyCanvas from './TopographyCanvas';
 
@@ -120,23 +120,17 @@ export default function Hero({ lang, onNavigate }) {
 
             {/* Main Polaroid Card */}
             <div className="relative z-10 rounded-3xl border border-mist bg-white p-4 pb-5 soft-card-shadow">
-              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-blush via-cream to-skyMist flex flex-col items-center justify-center p-6 text-center border border-mist/70">
-                {/* Clean visual slot ready for Tasya's real photo */}
-                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white/90 text-roseAccent shadow-sm">
-                  <Camera className="h-7 w-7" />
-                </div>
-                <p className="mt-4 font-serif text-xl font-bold text-espresso">
-                  Tasya Alya Kamila
-                </p>
-                <p className="mt-1 font-mono text-[11px] uppercase tracking-wider text-inkMuted">
-                  {t.photoPlaceholderNote}
-                </p>
-                <span className="mt-3 rounded-full bg-butterYellow/90 px-3 py-1 text-[11px] font-semibold text-espresso">
-                  @tsyalykmla
-                </span>
+              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-mist/70 bg-cream">
+                <img
+                  src={PORTFOLIO_DATA.profile.heroPhoto}
+                  alt="Tasya Alya Kamila"
+                  className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                />
+                {/* Soft bottom scrim for floating badge legibility */}
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-espressoDeep/65 via-espressoDeep/20 to-transparent" />
 
                 {/* Floating badge */}
-                <div className="absolute bottom-3 left-3 right-3 rounded-xl border border-white/80 bg-white/80 px-3 py-2 backdrop-blur-md text-left">
+                <div className="absolute bottom-3 left-3 right-3 rounded-xl border border-white/60 bg-ivory/90 px-3 py-2 backdrop-blur-md text-left shadow-sm">
                   <p className="text-[11px] font-bold text-espresso">
                     Google Student Ambassador ’26
                   </p>
@@ -187,7 +181,7 @@ export default function Hero({ lang, onNavigate }) {
         </motion.div>
       </div>
 
-      {/* Marquee Strip (Inspired by uploaded editorial image + Hibareit pause control) */}
+      {/* Marquee Strip */}
       <div className="relative z-10 mt-12 border-y border-mist bg-cream/85 py-3">
         <div className="overflow-hidden">
           <div className={`animate-marquee items-center gap-8 ${marqueePaused ? 'paused' : ''}`}>
