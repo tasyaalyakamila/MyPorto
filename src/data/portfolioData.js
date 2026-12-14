@@ -13,6 +13,7 @@ export const PORTFOLIO_DATA = {
     heroPhoto: '/images/hero-portrait.jpg',
     links: {
       instagram: 'https://www.instagram.com/tsyalykmla/',
+      tiktok: 'https://www.tiktok.com/@c4151um',
       linkedin: 'https://www.linkedin.com/in/tasyaalyakamila',
       github: 'https://github.com/tasyaalyakamila',
       cvDoc: 'https://docs.google.com/document/d/11tU2RVdqR2i4IoSpFLQ8EdruZGKNFMCIP0Di5UwkfY0/edit?usp=sharing',
@@ -64,20 +65,92 @@ export const PORTFOLIO_DATA = {
 
   metrics: {
     id: [
-      { value: '3.4K+', label: 'Followers Instagram', sub: '@tsyalykmla' },
+      { value: '3.4K+', label: 'Instagram @tsyalykmla', sub: 'Reels hingga 9.3K+ views' },
+      { value: '81.5K', label: 'Likes TikTok @c4151um', sub: '1.7K+ followers · Peak 321.7K views' },
       { value: 'Juara 1', label: 'Learning Innovation & Microteaching', sub: 'IMPACT & Eduforia 2026' },
       { value: 'Juara 2', label: 'PKM-VGK AMLI 2026', sub: 'Medali Perak · UNESA' },
       { value: 'HKI', label: 'Hak Cipta Terdaftar', sub: 'Video Gagasan Konstruktif' },
-      { value: '14', label: 'Sertifikat Resmi', sub: 'Kompetisi, Google AI & Acara' },
     ],
     en: [
-      { value: '3.4K+', label: 'Instagram Followers', sub: '@tsyalykmla' },
+      { value: '3.4K+', label: 'Instagram @tsyalykmla', sub: 'Reels up to 9.3K+ views' },
+      { value: '81.5K', label: 'TikTok Likes @c4151um', sub: '1.7K+ followers · Peak 321.7K views' },
       { value: '1st Place', label: 'Learning Innovation & Microteaching', sub: 'IMPACT & Eduforia 2026' },
       { value: '2nd Place', label: 'PKM-VGK AMLI 2026', sub: 'Silver Medal · UNESA' },
       { value: 'HKI', label: 'Registered Copyright', sub: 'Constructive Idea Video' },
-      { value: '14', label: 'Verified Certificates', sub: 'Competitions, Google AI & Events' },
     ],
   },
+
+  contentShowcase: [
+    {
+      id: 'reel-top-1',
+      platform: 'Instagram Reels',
+      handle: '@tsyalykmla',
+      views: '9.3K views',
+      title: { id: 'Featured Instagram Reel', en: 'Featured Instagram Reel' },
+      desc: { id: '506 likes · Konten pilihan di @tsyalykmla.', en: '506 likes · Featured Reel on @tsyalykmla.' },
+      url: 'https://www.instagram.com/tsyalykmla/reel/DbPGkgUP199/',
+      tint: 'bg-blush border-softPink',
+    },
+    {
+      id: 'reel-top-2',
+      platform: 'Instagram Reels',
+      handle: '@tsyalykmla',
+      views: '7.5K views',
+      title: { id: 'Campus & Creator Reel', en: 'Campus & Creator Reel' },
+      desc: { id: 'Storytelling & visual lifestyle di Instagram.', en: 'Storytelling & lifestyle Reel on Instagram.' },
+      url: 'https://www.instagram.com/tsyalykmla/reel/DZ-LcllvcQK/',
+      tint: 'bg-skyMist border-powderBlue',
+    },
+    {
+      id: 'reel-top-3',
+      platform: 'Instagram Reels',
+      handle: '@tsyalykmla',
+      views: '6.7K views',
+      title: { id: 'Education & AI Reel', en: 'Education & AI Reel' },
+      desc: { id: 'Konten edukasi dan produktivitas mahasiswa.', en: 'Student education & productivity Reel.' },
+      url: 'https://www.instagram.com/tsyalykmla/reel/DajhHNGvg7V/',
+      tint: 'bg-butterYellow/55 border-butterYellow',
+    },
+    {
+      id: 'reel-yesc',
+      platform: 'Instagram Reels',
+      handle: '@tsyalykmla',
+      views: '3.4K views',
+      title: { id: 'E-TRACE — YESC 2026 (BRIN)', en: 'E-TRACE — YESC 2026 (BRIN)' },
+      desc: {
+        id: 'Inovasi Energy Tracking & Adaptive Decision Engine untuk transisi energi.',
+        en: 'Energy Tracking & Adaptive Decision Engine innovation for energy transition.',
+      },
+      url: 'https://www.instagram.com/tsyalykmla/reel/DcqlxQdPhaY/',
+      tint: 'bg-cream border-kraft',
+    },
+    {
+      id: 'tiktok-bu',
+      platform: 'TikTok',
+      handle: '@c4151um',
+      views: '321.7K views',
+      title: { id: 'Beasiswa Unggulan 2025 (Viral)', en: 'Beasiswa Unggulan 2025 (Viral)' },
+      desc: {
+        id: 'Konten Beasiswa Unggulan yang menjangkau 321.7K+ penonton di TikTok.',
+        en: 'Beasiswa Unggulan post reaching 321.7K+ views on TikTok.',
+      },
+      url: 'https://www.tiktok.com/@c4151um/photo/7556490037911686421',
+      tint: 'bg-blush border-softPink',
+    },
+    {
+      id: 'tiktok-gsa',
+      platform: 'TikTok',
+      handle: '@c4151um',
+      views: '3.0K+ views',
+      title: { id: 'Google Student Ambassador ’26', en: 'Google Student Ambassador ’26' },
+      desc: {
+        id: 'Playlist 11+ video Gemini AI hacks, unboxing kit Google, & tips kuliah.',
+        en: '11+ video playlist on Gemini AI hacks, Google kit unboxing, & college tips.',
+      },
+      url: 'https://www.tiktok.com/@c4151um/video/7669461866275704085',
+      tint: 'bg-skyMist border-powderBlue',
+    },
+  ],
 
   folders: [
     {

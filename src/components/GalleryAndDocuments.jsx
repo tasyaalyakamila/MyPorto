@@ -267,8 +267,8 @@ export default function GalleryAndDocuments({ lang }) {
                 </h3>
                 <p className="mt-1 text-sm text-inkMuted">
                   {lang === 'id'
-                    ? 'Profil @tsyalykmla (3.4K+), layanan Reels/UGC, dan MC/Moderator.'
-                    : '@tsyalykmla profile (3.4K+), Reels/UGC services, and MC/Moderator.'}
+                    ? 'Profil @tsyalykmla (3.4K+) & TikTok @c4151um (81.5K likes), layanan Reels/UGC, dan MC/Moderator.'
+                    : '@tsyalykmla (3.4K+) & TikTok @c4151um (81.5K likes) profile, Reels/UGC services, and MC/Moderator.'}
                 </p>
               </div>
               <a

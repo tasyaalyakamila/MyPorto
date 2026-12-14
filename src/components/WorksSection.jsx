@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowUpRight, X, CheckCircle2, Sparkles } from 'lucide-react';
+import { ArrowUpRight, X, CheckCircle2, Sparkles, Play, Eye } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 import TopographyCanvas from './TopographyCanvas';
 
@@ -163,6 +163,81 @@ export default function WorksSection({ lang, activeFilter, setActiveFilter }) {
             ))}
           </AnimatePresence>
         </motion.div>
+
+        {/* Featured Reels & TikTok Content Examples */}
+        <div className="mt-16 border-t border-mist pt-14">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="font-mono text-xs font-semibold uppercase tracking-widest text-roseAccent">
+                {lang === 'id' ? 'Contoh Konten' : 'Content Samples'}
+              </p>
+              <h3 className="mt-1.5 font-serif text-2xl font-bold text-espresso sm:text-3xl">
+                Instagram Reels &amp;{' '}
+                <span className="italic font-semibold text-roseAccent">TikTok</span>
+              </h3>
+            </div>
+            <div className="flex flex-wrap gap-3 text-xs font-semibold">
+              <a
+                href={PORTFOLIO_DATA.profile.links.instagram}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-full border border-mist bg-white px-3.5 py-1.5 text-espresso hover:border-softPink hover:bg-blush/50"
+              >
+                IG @tsyalykmla ↗
+              </a>
+              <a
+                href={PORTFOLIO_DATA.profile.links.tiktok}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-full border border-mist bg-white px-3.5 py-1.5 text-espresso hover:border-powderBlue hover:bg-skyMist/60"
+              >
+                TikTok @c4151um ↗
+              </a>
+            </div>
+          </div>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {PORTFOLIO_DATA.contentShowcase.map((reel) => (
+              <motion.a
+                key={reel.id}
+                href={reel.url}
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ y: -4 }}
+                className="group rounded-2xl border border-mist bg-white p-5 soft-card-shadow flex flex-col justify-between hover:border-softPink"
+              >
+                <div>
+                  <div
+                    className={`mb-4 flex items-center justify-between rounded-xl border px-3 py-2 ${reel.tint}`}
+                  >
+                    <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase text-espresso">
+                      <Play className="h-3 w-3 fill-roseAccent text-roseAccent" />
+                      {reel.platform} · {reel.handle}
+                    </span>
+                    <span className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold text-inkMuted">
+                      <Eye className="h-3 w-3" />
+                      {reel.views}
+                    </span>
+                  </div>
+
+                  <h4 className="font-serif text-base font-bold text-espresso group-hover:text-roseAccent transition-colors">
+                    {reel.title[lang]}
+                  </h4>
+                  <p className="mt-1 text-xs leading-relaxed text-inkMuted">
+                    {reel.desc[lang]}
+                  </p>
+                </div>
+
+                <div className="mt-4 flex items-center justify-between border-t border-mist/70 pt-3">
+                  <span className="text-[11px] font-semibold text-roseAccent inline-flex items-center gap-1">
+                    {lang === 'id' ? 'Tonton Konten' : 'Watch Content'}
+                    <ArrowUpRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </span>
+                </div>
+              </motion.a>
+            ))}
+          </div>
+        </div>
       </div>
 
       {/* Case Study Modal */}

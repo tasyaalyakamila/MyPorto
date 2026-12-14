@@ -88,6 +88,14 @@ export default function ContactFooter({ lang, onNavigate }) {
                   Instagram @tsyalykmla ↗
                 </a>
                 <a
+                  href={PORTFOLIO_DATA.profile.links.tiktok}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-roseAccent transition-colors"
+                >
+                  TikTok @c4151um ↗
+                </a>
+                <a
                   href={PORTFOLIO_DATA.profile.links.linkedin}
                   target="_blank"
                   rel="noreferrer"

@@ -77,6 +77,14 @@ export default function Hero({ lang, onNavigate }) {
                   Instagram ↗
                 </a>
                 <a
+                  href={PORTFOLIO_DATA.profile.links.tiktok}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 transition-colors hover:text-roseAccent"
+                >
+                  TikTok ↗
+                </a>
+                <a
                   href={PORTFOLIO_DATA.profile.links.linkedin}
                   target="_blank"
                   rel="noreferrer"
