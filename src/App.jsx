@@ -3,23 +3,24 @@ import Lenis from 'lenis';
 import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import DossierFolders from './components/DossierFolders';
-import WorksSection from './components/WorksSection';
-import JourneySection from './components/JourneySection';
-import GalleryAndDocuments from './components/GalleryAndDocuments';
+import MarqueeStrip from './components/MarqueeStrip';
+import AboutSection from './components/AboutSection';
+import BentoShowcase from './components/BentoShowcase';
+import SkillsTable from './components/SkillsTable';
+import ExploreAndCertificates from './components/ExploreAndCertificates';
+import DocumentsSection from './components/DocumentsSection';
 import ContactFooter from './components/ContactFooter';
 import MusicPlayer from './components/MusicPlayer';
 
-const SECTION_IDS = ['hero', 'services', 'works', 'journey', 'gallery', 'certificates', 'contact'];
+const SECTION_IDS = ['works', 'content', 'skills', 'certificates', 'documents', 'contact'];
 
 export default function App() {
   const [lang, setLang] = useState('id');
-  const [activeSection, setActiveSection] = useState('hero');
-  const [worksFilter, setWorksFilter] = useState('all');
+  const [activeSection, setActiveSection] = useState('');
 
   useEffect(() => {
     const lenis = new Lenis({
-      duration: 1.1,
+      duration: 1.05,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
     });
@@ -31,7 +32,13 @@ export default function App() {
     }
     rafId = requestAnimationFrame(raf);
 
+    const onScrollTop = () => {
+      if (window.scrollY < 400) setActiveSection('');
+    };
+    window.addEventListener('scroll', onScrollTop, { passive: true });
+
     return () => {
+      window.removeEventListener('scroll', onScrollTop);
       cancelAnimationFrame(rafId);
       lenis.destroy();
     };
@@ -46,7 +53,7 @@ export default function App() {
         ([entry]) => {
           if (entry.isIntersecting) setActiveSection(id);
         },
-        { rootMargin: '-35% 0px -45% 0px' }
+        { rootMargin: '-32% 0px -48% 0px' }
       );
       obs.observe(el);
       observers.push(obs);
@@ -55,36 +62,38 @@ export default function App() {
   }, []);
 
   const scrollToSection = (id) => {
+    if (id === 'top') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
     const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
-  const handleSelectFolderCategory = (categoryKey) => {
-    setWorksFilter(categoryKey);
-    scrollToSection('works');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-ivory text-espresso">
+      <div className="min-h-screen bg-canvas text-ink">
         <Navbar
           lang={lang}
           setLang={setLang}
           activeSection={activeSection}
           onNavigate={scrollToSection}
         />
-        <main>
-          <Hero lang={lang} onNavigate={scrollToSection} />
-          <DossierFolders lang={lang} onSelectCategory={handleSelectFolderCategory} />
-          <WorksSection
-            lang={lang}
-            activeFilter={worksFilter}
-            setActiveFilter={setWorksFilter}
-          />
-          <JourneySection lang={lang} />
-          <GalleryAndDocuments lang={lang} />
+
+        {/* Sticky Hero layered behind the rising rounded-top cream sheet */}
+        <Hero lang={lang} onNavigate={scrollToSection} />
+
+        {/* Rising Sheet (signature hibareit.my.id transition) */}
+        <main className="relative z-10 rounded-t-[2.5rem] border-t border-mist bg-canvas sheet-shadow">
+          <MarqueeStrip lang={lang} />
+          <AboutSection lang={lang} />
+          <BentoShowcase lang={lang} />
+          <SkillsTable lang={lang} />
+          <ExploreAndCertificates lang={lang} />
+          <DocumentsSection lang={lang} />
           <ContactFooter lang={lang} onNavigate={scrollToSection} />
         </main>
+
         <MusicPlayer lang={lang} />
       </div>
     </MotionConfig>

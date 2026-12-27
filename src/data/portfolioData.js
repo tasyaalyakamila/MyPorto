@@ -1,16 +1,14 @@
 export const PORTFOLIO_DATA = {
   profile: {
     name: 'Tasya Alya Kamila',
-    shortName: 'Tasya',
-    handle: '@tsyalykmla',
+    firstName: 'Tasya',
+    lastName: 'Kamila',
+    handleIg: '@tsyalykmla',
+    handleTiktok: '@c4151um',
     email: 'tasyakamila1206@gmail.com',
     location: 'Bandung, Indonesia',
-    university: 'Universitas Pendidikan Indonesia (UPI)',
-    major: {
-      id: 'Pendidikan Kimia',
-      en: 'Chemistry Education',
-    },
     heroPhoto: '/images/hero-portrait.jpg',
+    aboutPhoto: '/images/cafe-lifestyle.jpg',
     links: {
       instagram: 'https://www.instagram.com/tsyalykmla/',
       tiktok: 'https://www.tiktok.com/@c4151um',
@@ -23,454 +21,473 @@ export const PORTFOLIO_DATA = {
 
   nav: {
     id: [
-      { id: 'hero', label: 'Home' },
-      { id: 'services', label: 'Layanan' },
       { id: 'works', label: 'Karya' },
-      { id: 'journey', label: 'Rekam Jejak' },
-      { id: 'gallery', label: 'Galeri' },
+      { id: 'content', label: 'Konten' },
+      { id: 'skills', label: 'Keahlian' },
       { id: 'certificates', label: 'Sertifikat' },
+      { id: 'documents', label: 'CV' },
     ],
     en: [
-      { id: 'hero', label: 'Home' },
-      { id: 'services', label: 'Services' },
       { id: 'works', label: 'Works' },
-      { id: 'journey', label: 'Journey' },
-      { id: 'gallery', label: 'Gallery' },
+      { id: 'content', label: 'Content' },
+      { id: 'skills', label: 'Skills' },
       { id: 'certificates', label: 'Certificates' },
+      { id: 'documents', label: 'CV' },
     ],
   },
 
   hero: {
     id: {
-      headlineStart: 'Halo, aku',
-      headlineItalic1: 'Tasya Alya Kamila.',
-      headlineMid: 'Aktif di',
-      headlineItalic2: 'konten, edukasi & AI.',
-      subtitle:
-        'Mahasiswi Pendidikan Kimia UPI, Content Creator (@tsyalykmla), Google Student Ambassador ’26, Awardee Beasiswa Unggulan ’25, dan MC/Moderator di Bandung.',
-      ctaPrimary: 'Lihat Karya',
-      ctaSecondary: 'Lihat CV',
+      roleLine: 'Content Creator, MC & Moderator, Learning Innovator',
+      subLine: 'Pendidikan Kimia, Universitas Pendidikan Indonesia. Bandung.',
+      ctaPrimary: 'Lihat karya',
+      ctaSecondary: 'Kirim pesan',
     },
     en: {
-      headlineStart: 'Hi, I’m',
-      headlineItalic1: 'Tasya Alya Kamila.',
-      headlineMid: 'Working in',
-      headlineItalic2: 'content, education & AI.',
-      subtitle:
-        'Chemistry Education student at UPI, Content Creator (@tsyalykmla), Google Student Ambassador ’26, Beasiswa Unggulan ’25 Awardee, and MC/Moderator in Bandung.',
-      ctaPrimary: 'View Works',
-      ctaSecondary: 'View CV',
+      roleLine: 'Content Creator, MC & Moderator, Learning Innovator',
+      subLine: 'Chemistry Education, Universitas Pendidikan Indonesia. Bandung.',
+      ctaPrimary: 'View works',
+      ctaSecondary: 'Send message',
     },
-  },
-
-  metrics: {
-    id: [
-      { value: '3.4K+', label: 'Instagram @tsyalykmla', sub: 'Reels hingga 9.3K+ views' },
-      { value: '81.5K', label: 'Likes TikTok @c4151um', sub: '1.7K+ followers · Peak 321.7K views' },
-      { value: 'Juara 1', label: 'Learning Innovation & Microteaching', sub: 'IMPACT & Eduforia 2026' },
-      { value: 'Juara 2', label: 'PKM-VGK AMLI 2026', sub: 'Medali Perak · UNESA' },
-      { value: 'HKI', label: 'Hak Cipta Terdaftar', sub: 'Video Gagasan Konstruktif' },
+    constellationNodes: [
+      { label: 'Content Creator', x: 9, y: 15, size: 10, accent: true },
+      { label: 'Google Gemini', x: 26, y: 12, size: 7, accent: false },
+      { label: 'PKM-VGK AMLI', x: 74, y: 12, size: 9, accent: true },
+      { label: 'HKI STEM', x: 91, y: 17, size: 7, accent: false },
+      { label: 'Canva & CapCut', x: 9, y: 58, size: 7, accent: false },
+      { label: 'MC & Moderator', x: 21, y: 74, size: 8, accent: true },
+      { label: 'Microteaching', x: 79, y: 73, size: 8, accent: false },
+      { label: 'Learning Innovation', x: 89, y: 55, size: 10, accent: true },
+      { label: 'UGC & Reels', x: 35, y: 77, size: 6, accent: false },
+      { label: 'Chemistry Ed', x: 64, y: 77, size: 6, accent: false },
     ],
-    en: [
-      { value: '3.4K+', label: 'Instagram @tsyalykmla', sub: 'Reels up to 9.3K+ views' },
-      { value: '81.5K', label: 'TikTok Likes @c4151um', sub: '1.7K+ followers · Peak 321.7K views' },
-      { value: '1st Place', label: 'Learning Innovation & Microteaching', sub: 'IMPACT & Eduforia 2026' },
-      { value: '2nd Place', label: 'PKM-VGK AMLI 2026', sub: 'Silver Medal · UNESA' },
-      { value: 'HKI', label: 'Registered Copyright', sub: 'Constructive Idea Video' },
+    constellationEdges: [
+      [0, 1], [1, 2], [2, 3], [3, 7],
+      [0, 4], [4, 5], [5, 8], [7, 6], [6, 9], [8, 9],
     ],
   },
 
-  contentShowcase: [
-    {
-      id: 'reel-top-1',
-      platform: 'Instagram Reels',
-      handle: '@tsyalykmla',
-      views: '9.3K views',
-      title: { id: 'Featured Instagram Reel', en: 'Featured Instagram Reel' },
-      desc: { id: '506 likes · Konten pilihan di @tsyalykmla.', en: '506 likes · Featured Reel on @tsyalykmla.' },
-      url: 'https://www.instagram.com/tsyalykmla/reel/DbPGkgUP199/',
-      tint: 'bg-blush border-softPink',
-    },
-    {
-      id: 'reel-top-2',
-      platform: 'Instagram Reels',
-      handle: '@tsyalykmla',
-      views: '7.5K views',
-      title: { id: 'Campus & Creator Reel', en: 'Campus & Creator Reel' },
-      desc: { id: 'Storytelling & visual lifestyle di Instagram.', en: 'Storytelling & lifestyle Reel on Instagram.' },
-      url: 'https://www.instagram.com/tsyalykmla/reel/DZ-LcllvcQK/',
-      tint: 'bg-skyMist border-powderBlue',
-    },
-    {
-      id: 'reel-top-3',
-      platform: 'Instagram Reels',
-      handle: '@tsyalykmla',
-      views: '6.7K views',
-      title: { id: 'Education & AI Reel', en: 'Education & AI Reel' },
-      desc: { id: 'Konten edukasi dan produktivitas mahasiswa.', en: 'Student education & productivity Reel.' },
-      url: 'https://www.instagram.com/tsyalykmla/reel/DajhHNGvg7V/',
-      tint: 'bg-butterYellow/55 border-butterYellow',
-    },
-    {
-      id: 'reel-yesc',
-      platform: 'Instagram Reels',
-      handle: '@tsyalykmla',
-      views: '3.4K views',
-      title: { id: 'E-TRACE — YESC 2026 (BRIN)', en: 'E-TRACE — YESC 2026 (BRIN)' },
-      desc: {
-        id: 'Inovasi Energy Tracking & Adaptive Decision Engine untuk transisi energi.',
-        en: 'Energy Tracking & Adaptive Decision Engine innovation for energy transition.',
-      },
-      url: 'https://www.instagram.com/tsyalykmla/reel/DcqlxQdPhaY/',
-      tint: 'bg-cream border-kraft',
-    },
-    {
-      id: 'tiktok-bu',
-      platform: 'TikTok',
-      handle: '@c4151um',
-      views: '321.7K views',
-      title: { id: 'Beasiswa Unggulan 2025 (Viral)', en: 'Beasiswa Unggulan 2025 (Viral)' },
-      desc: {
-        id: 'Konten Beasiswa Unggulan yang menjangkau 321.7K+ penonton di TikTok.',
-        en: 'Beasiswa Unggulan post reaching 321.7K+ views on TikTok.',
-      },
-      url: 'https://www.tiktok.com/@c4151um/photo/7556490037911686421',
-      tint: 'bg-blush border-softPink',
-    },
-    {
-      id: 'tiktok-gsa',
-      platform: 'TikTok',
-      handle: '@c4151um',
-      views: '3.0K+ views',
-      title: { id: 'Google Student Ambassador ’26', en: 'Google Student Ambassador ’26' },
-      desc: {
-        id: 'Playlist 11+ video Gemini AI hacks, unboxing kit Google, & tips kuliah.',
-        en: '11+ video playlist on Gemini AI hacks, Google kit unboxing, & college tips.',
-      },
-      url: 'https://www.tiktok.com/@c4151um/video/7669461866275704085',
-      tint: 'bg-skyMist border-powderBlue',
-    },
+  marquee: [
+    { label: 'IMPACT 2026', image: '/images/learning-innovation-impact.jpg', tag: '1st Place' },
+    { label: 'Beasiswa Unggulan ’25', image: '/images/beasiswa-unggulan.jpg', tag: 'Awardee' },
+    { label: '@tsyalykmla', image: '/images/cafe-lifestyle.jpg', tag: 'Content' },
+    { label: 'FPMIPA UPI', image: '/images/fpmipa-upi.jpg', tag: 'Leadership' },
+    { label: 'SMA Labschool UPI', image: '/images/labschool-upi.jpg', tag: 'Teaching' },
+    { label: 'Cultural & Formal', image: '/images/kebaya-outdoor.jpg', tag: 'Events' },
+    { label: 'PKM-VGK AMLI', image: '/images/hero-portrait.jpg', tag: 'Silver Medal' },
   ],
 
-  folders: [
-    {
-      id: 'content',
-      code: '01',
-      tone: 'pink',
-      filterKey: 'content',
-      title: { id: 'Content Creation & UGC', en: 'Content Creation & UGC' },
-      desc: {
-        id: 'Bikin Reels, carousel Canva, script video, dan konten lifestyle kampus.',
-        en: 'Short-form Reels, Canva carousels, video scripts, and campus lifestyle content.',
-      },
-      tags: ['Reels / TikTok', 'UGC', 'Canva & CapCut'],
-      sheetTitle: 'AI Kitchen Sidekick · GSA',
+  about: {
+    id: {
+      headingLine1: 'Edukasi yang jelas,',
+      headingLine2: 'cerita yang jujur.',
+      p1: 'Saya Tasya Alya Kamila, mahasiswi Pendidikan Kimia di Universitas Pendidikan Indonesia (UPI). Di luar kelas, saya aktif membuat konten edukasi dan lifestyle di Instagram (@tsyalykmla) serta TikTok (@c4151um), sekaligus menjadi MC dan moderator di berbagai acara kampus.',
+      p2: 'Sebelumnya saya menjadi Google Student Ambassador Class of 2026 (Gemini Rising Star) dan menerima Beasiswa Unggulan Kemendikdasmen 2025. Buat saya, materi sains atau teknologi akan lebih mudah diterima kalau dikemas rapi, ringan, dan relevan.',
+      stats: [
+        { target: 5, suffix: '.2K+', label: 'Followers gabungan IG & TikTok', accent: false },
+        { target: 81, suffix: '.5K', label: 'Likes TikTok @c4151um', accent: false },
+        { target: 14, suffix: '', label: 'Sertifikat kompetisi, AI & acara', accent: false },
+        { target: 698, suffix: '', label: 'Skor UKBI (Sangat Unggul)', accent: true },
+      ],
     },
-    {
-      id: 'mc',
-      code: '02',
-      tone: 'blue',
-      filterKey: 'speaking',
-      title: { id: 'MC, Moderator & Speaker', en: 'MC, Moderator & Speaker' },
-      desc: {
-        id: 'Memandu seminar, konferensi internasional, dan workshop kampus.',
-        en: 'Hosting seminars, international conferences, and campus workshops.',
-      },
-      tags: ['Public Speaking', 'MC', 'Moderator'],
-      sheetTitle: 'ICoACCE UPI · EXPO Kimia',
+    en: {
+      headingLine1: 'Clear education,',
+      headingLine2: 'honest storytelling.',
+      p1: 'I’m Tasya Alya Kamila, a Chemistry Education student at Universitas Pendidikan Indonesia (UPI). Outside the lab, I create education and lifestyle content on Instagram (@tsyalykmla) and TikTok (@c4151um), and host events as an MC and moderator.',
+      p2: 'I graduated as a Google Student Ambassador Class of 2026 (Gemini Rising Star) and received the 2025 Beasiswa Unggulan scholarship. Science and tech land better when they’re explained simply, visually, and honestly.',
+      stats: [
+        { target: 5, suffix: '.2K+', label: 'Combined IG & TikTok followers', accent: false },
+        { target: 81, suffix: '.5K', label: 'TikTok likes on @c4151um', accent: false },
+        { target: 14, suffix: '', label: 'Verified competition & AI certs', accent: false },
+        { target: 698, suffix: '', label: 'UKBI score (Superior)', accent: true },
+      ],
     },
-    {
-      id: 'innovation',
-      code: '03',
-      tone: 'yellow',
-      filterKey: 'innovation',
-      title: { id: 'Learning Innovation & HKI', en: 'Learning Innovation & HKI' },
-      desc: {
-        id: 'Media belajar kimia interaktif dan video gagasan konstruktif ber-HKI.',
-        en: 'Interactive chemistry learning media and HKI-registered constructive videos.',
-      },
-      tags: ['IMPACT 2026', 'HKI', 'STEM'],
-      sheetTitle: 'Precision Land Restoration',
-    },
-    {
-      id: 'ambassador',
-      code: '04',
-      tone: 'kraft',
-      filterKey: 'awards',
-      title: { id: 'Google Student Ambassador', en: 'Google Student Ambassador' },
-      desc: {
-        id: 'Mengadakan workshop Gemini AI dan edukasi tools digital di kampus.',
-        en: 'Running Gemini AI workshops and digital tools sessions on campus.',
-      },
-      tags: ['Google Gemini', 'Workshop', 'Community'],
-      sheetTitle: 'Google Indonesia · ’26',
-    },
-  ],
+  },
 
-  works: [
+  worksBento: [
     {
       id: 'pkm-vgk-amli',
-      category: 'awards',
       featured: true,
-      year: '2026',
-      badge: { id: 'Juara 2 (Perak) · AMLI UNESA 2026', en: '2nd Place (Silver) · AMLI UNESA 2026' },
-      title: 'Precision Land Restoration & Circular Improvement Berbasis STEM',
-      subtitle: {
-        id: 'Video Gagasan Konstruktif untuk Rehabilitasi Lahan Pascatambang guna Mendukung Kemandirian Pangan',
-        en: 'STEM-Based Constructive Idea Video for Post-Mining Land Rehabilitation Supporting Food Sovereignty',
-      },
+      role: { id: 'Juara 2 (Medali Perak) · PKM-VGK AMLI 2026', en: '2nd Place (Silver Medal) · PKM-VGK AMLI 2026' },
+      title: 'Precision Land Restoration & Circular Improvement',
+      date: 'Jul – Nov 2026',
+      image: '/images/fpmipa-upi.jpg',
       summary: {
-        id: 'Meraih Juara 2 (Medali Perak) PKM-VGK AMLI 2026 di UNESA lewat konsep pemulihan lahan pascatambang berbasis STEM dan pendekatan sirkular.',
-        en: 'Won 2nd Place (Silver Medal) at PKM-VGK AMLI 2026 (UNESA) with a STEM and circular-improvement concept for post-mining land restoration.',
+        id: 'Video gagasan konstruktif berbasis STEM untuk rehabilitasi lahan pascatambang guna mendukung kemandirian pangan. Meraih Juara 2 (Medali Perak) dan pendanaan AMLI 2026 di UNESA.',
+        en: 'STEM-based constructive idea video on post-mining land rehabilitation supporting food sovereignty. Won 2nd Place (Silver Medal) and AMLI 2026 funding at UNESA.',
       },
-      deliverables: {
-        id: ['Riset literatur & penyusunan konsep STEM', 'Penulisan naskah dan storyboard', 'Produksi & editing video gagasan'],
-        en: ['Literature research & STEM concept', 'Scriptwriting & storyboarding', 'Video production & editing'],
+      tags: ['PKM-VGK AMLI', 'STEM', 'Circular Economy', 'Video Production'],
+      contributions: {
+        id: [
+          'Riset literatur dan perumusan alur restorasi lahan pascatambang berbasis STEM.',
+          'Penulisan naskah narasi dan storyboard video gagasan konstruktif.',
+          'Koordinasi produksi visual serta penyuntingan video akhir.',
+        ],
+        en: [
+          'Literature research and STEM-based post-mining land restoration framework.',
+          'Scriptwriting and visual storyboarding for the constructive idea video.',
+          'Visual production coordination and final video editing.',
+        ],
       },
-      tags: ['PKM-VGK AMLI', 'STEM', 'Video Production'],
-      accent: 'softPink',
+      externalUrl: 'https://drive.google.com/file/d/1ravlVVt1QqGH87vR6AivTclmRjFD21MN/view',
+      externalLabel: { id: 'Lihat sertifikat', en: 'View certificate' },
+    },
+    {
+      id: 'impact-2026',
+      featured: false,
+      role: { id: 'First Place · IMPACT 2026 UMRAH', en: 'First Place · IMPACT 2026 UMRAH' },
+      title: 'Learning Innovation',
+      date: '12 Nov 2026',
+      image: '/images/learning-innovation-impact.jpg',
+      summary: {
+        id: 'Juara 1 kategori Learning Innovation pada International Maritime, Pedagogy, and Innovation Competition (IMPACT) 2026 di Universitas Maritim Raja Ali Haji.',
+        en: 'First Place in Learning Innovation at the International Maritime, Pedagogy, and Innovation Competition (IMPACT) 2026 at UMRAH.',
+      },
+      tags: ['IMPACT 2026', 'Learning Media', 'Pedagogy'],
+      contributions: {
+        id: [
+          'Perancangan media pembelajaran kimia yang interaktif dan mudah dipahami.',
+          'Penyusunan deck presentasi dan demonstrasi langsung di tahap final.',
+        ],
+        en: [
+          'Designed interactive chemistry learning media tailored for clarity.',
+          'Prepared pitch deck and delivered the live final demonstration.',
+        ],
+      },
+      externalUrl: 'https://drive.google.com/file/d/1sLCiNfj2jv38Ssy2SHYXFYfoqtnXlP66/view',
+      externalLabel: { id: 'Sertifikat IMPACT', en: 'IMPACT cert' },
     },
     {
       id: 'hki-vgk',
-      category: 'innovation',
       featured: false,
-      year: '2026',
-      badge: { id: 'HKI Terdaftar', en: 'Registered HKI' },
-      title: 'HKI: Video Gagasan Konstruktif Precision Land Restoration',
-      subtitle: {
-        id: 'Hak Kekayaan Intelektual — Karya Video Gagasan Konstruktif Berbasis STEM',
-        en: 'Intellectual Property Rights — STEM-Based Constructive Idea Video',
-      },
+      role: { id: 'Hak Kekayaan Intelektual', en: 'Intellectual Property (HKI)' },
+      title: 'HKI Video Gagasan Konstruktif',
+      date: '2026',
+      image: '/images/hero-portrait.jpg',
       summary: {
-        id: 'Video gagasan konstruktif tentang rehabilitasi lahan pascatambang untuk kemandirian pangan ini sudah resmi tercatat Hak Kekayaan Intelektualnya (HKI).',
-        en: 'This constructive video on post-mining land rehabilitation for food sovereignty is officially registered under Indonesian Intellectual Property (HKI).',
+        id: 'Karya audio-visual “Precision Land Restoration dan Circular Improvement Berbasis STEM” resmi terdaftar sebagai Hak Cipta (HKI).',
+        en: 'The STEM constructive video “Precision Land Restoration & Circular Improvement” is officially registered under Indonesian copyright (HKI).',
       },
-      deliverables: {
-        id: ['Penyusunan berkas deskripsi ciptaan', 'Pencatatan Hak Cipta resmi'],
-        en: ['Technical work description', 'Official copyright registration'],
+      tags: ['HKI', 'Copyright', 'STEM Video'],
+      contributions: {
+        id: [
+          'Dokumentasi teknis dan deskripsi ciptaan video gagasan.',
+          'Pengurusan dan pencatatan Hak Kekayaan Intelektual resmi.',
+        ],
+        en: [
+          'Prepared technical documentation and creative brief.',
+          'Completed official Indonesian copyright registration (HKI).',
+        ],
       },
-      tags: ['HKI', 'Copyright', 'Video'],
-      accent: 'butterYellow',
+      externalUrl: 'https://drive.google.com/file/d/1qv_yZWxCU0e6nDdSsebEv1ccSdYa_MXO/view',
+      externalLabel: { id: 'Medali Perak', en: 'Silver Medal' },
     },
     {
-      id: 'learning-innovation',
-      category: 'innovation',
+      id: 'gsa-2026',
       featured: false,
-      year: '2026',
-      badge: { id: '1st Place · IMPACT 2026 UMRAH', en: '1st Place · IMPACT 2026 UMRAH' },
-      title: 'Juara 1 Learning Innovation — IMPACT 2026',
-      subtitle: {
-        id: 'International Maritime, Pedagogy, and Innovation Competition (UMRAH, 12 Nov 2026)',
-        en: 'International Maritime, Pedagogy, and Innovation Competition (UMRAH, Nov 12, 2026)',
-      },
+      role: { id: 'Google Indonesia · Rising Star', en: 'Google Indonesia · Rising Star' },
+      title: 'Google Student Ambassador ’26',
+      date: 'Apr – Agu 2026',
+      image: '/images/cafe-lifestyle.jpg',
       summary: {
-        id: 'Juara 1 kategori Learning Innovation pada ajang IMPACT 2026 lewat rancangan media belajar yang membuat konsep kimia lebih mudah dipahami.',
-        en: '1st Place in Learning Innovation at IMPACT 2026 with interactive learning media designed to make chemistry concepts easier to grasp.',
+        id: 'Membuat seri konten AI productivity & Gemini di IG/TikTok serta mengadakan workshop literasi digital di lingkungan kampus UPI.',
+        en: 'Produced AI productivity & Gemini content series on IG/TikTok and ran campus digital literacy workshops at UPI.',
       },
-      deliverables: {
-        id: ['Desain media pembelajaran', 'Presentasi & demo final'],
-        en: ['Learning media design', 'Final pitching & demo'],
+      tags: ['Gemini AI', 'Workshop', 'Campus Campaign'],
+      contributions: {
+        id: [
+          '11+ video edukasi Gemini AI di TikTok @c4151um (playlist GSA ’26).',
+          'Merancang dan memandu workshop pemanfaatan Google AI untuk mahasiswa.',
+        ],
+        en: [
+          '11+ Gemini AI educational videos on TikTok @c4151um (GSA ’26 playlist).',
+          'Designed and hosted Google AI workshops for university students.',
+        ],
       },
-      tags: ['IMPACT 2026', 'Learning Innovation', 'Pedagogy'],
-      accent: 'powderBlue',
+      externalUrl: 'https://drive.google.com/file/d/1mVvbHbMItHQIgE3tndg6QP-HznEmJh6t/view',
+      externalLabel: { id: 'Sertifikat GSA', en: 'GSA cert' },
     },
     {
-      id: 'gsa-gemini',
-      category: 'content',
-      featured: true,
-      year: '2026',
-      badge: { id: 'Google Indonesia · Rising Star', en: 'Google Indonesia · Rising Star' },
-      title: 'Google Student Ambassador — Konten AI & Kampus',
-      subtitle: {
-        id: 'Seri Konten @tsyalykmla: AI Kitchen Sidekick & Gemini di Kehidupan Kuliah',
-        en: '@tsyalykmla Content Series: AI Kitchen Sidekick & Gemini for College Life',
-      },
-      summary: {
-        id: 'Lulusan Google Student Ambassador Class of 2026. Membuat seri konten Reels & carousel tentang pemanfaatan Gemini AI sehari-hari serta mengadakan workshop di UPI.',
-        en: 'Google Student Ambassador Class of 2026 graduate. Created Reels and carousel series on everyday Gemini AI workflows and hosted campus workshops at UPI.',
-      },
-      deliverables: {
-        id: ['Konten Reels & carousel #TeamGoogle', 'Naskah konten & editing di CapCut/Canva', 'Workshop Gemini AI untuk mahasiswa'],
-        en: ['#TeamGoogle Reels & carousels', 'Content scripting & CapCut/Canva editing', 'Campus Gemini AI workshops'],
-      },
-      tags: ['Content Creator', 'Google Gemini', 'Reels & Carousel'],
-      accent: 'powderBlue',
-    },
-    {
-      id: 'microteaching-nasional',
-      category: 'speaking',
+      id: 'microteaching-2026',
       featured: false,
-      year: '2026',
-      badge: { id: 'Juara 1 · Eduforia 2026', en: '1st Place · Eduforia 2026' },
-      title: 'Juara I Microteaching Nasional — FKIP USN Kolaka',
-      subtitle: {
-        id: 'Eduforia 2026 (19 Juni 2026)',
-        en: 'Eduforia 2026 (June 19, 2026)',
-      },
+      role: { id: 'Juara 1 Nasional · Eduforia 2026', en: '1st Place National · Eduforia 2026' },
+      title: 'Microteaching FKIP USN Kolaka',
+      date: '19 Jun 2026',
+      image: '/images/labschool-upi.jpg',
       summary: {
-        id: 'Meraih Juara 1 Microteaching Nasional dengan simulasi pembelajaran kimia yang runtut, interaktif, dan komunikatif.',
-        en: 'Won 1st Place in National Microteaching with a clear, interactive chemistry teaching simulation.',
+        id: 'Peringkat pertama lomba microteaching nasional lewat simulasi mengajar kimia yang terstruktur, komunikatif, dan interaktif.',
+        en: 'First place in a national microteaching competition with a structured, engaging chemistry lesson simulation.',
       },
-      deliverables: {
-        id: ['RPP & media ajar', 'Praktik mengajar & tanya jawab'],
-        en: ['Lesson plan & teaching media', 'Live teaching simulation'],
+      tags: ['Microteaching', 'Teaching', 'Public Speaking'],
+      contributions: {
+        id: [
+          'Penyusunan perangkat ajar dan skenario pembelajaran aktif.',
+          'Praktik mengajar dan manajemen interaksi peserta secara efektif.',
+        ],
+        en: [
+          'Developed lesson plans and active classroom scenarios.',
+          'Delivered live instruction and interactive Q&A.',
+        ],
       },
-      tags: ['Microteaching', 'Public Speaking', 'Teaching'],
-      accent: 'softPink',
+      externalUrl: 'https://drive.google.com/file/d/10kRbW0pAJ2PQh_utl95NSRTV8tLNMfL4/view',
+      externalLabel: { id: 'Sertifikat', en: 'Certificate' },
     },
     {
       id: 'mc-moderator',
-      category: 'speaking',
       featured: false,
-      year: '2025–2026',
-      badge: { id: 'MC · Moderator · Acara', en: 'MC · Moderator · Events' },
-      title: 'MC, Moderator & Divisi Acara Konferensi',
-      subtitle: {
-        id: 'ICoACCE FPMIPA UPI 2026, EXPO Kimia UPI 2026 & Peer Facilitator',
-        en: 'ICoACCE FPMIPA UPI 2026, EXPO Kimia UPI 2026 & Peer Facilitator',
-      },
+      role: { id: 'MC · Moderator · Divisi Acara', en: 'MC · Moderator · Events' },
+      title: 'ICoACCE, EXPO Kimia & Peer Facilitator',
+      date: '2025 – 2026',
+      image: '/images/kebaya-outdoor.jpg',
       summary: {
-        id: 'Memandu acara kampus hingga konferensi internasional, menyusun rundown, mendampingi moderator, serta aktif sebagai Peer Facilitator UPI.',
-        en: 'Hosted campus events and international conferences, structured rundowns, supported moderators, and served as a UPI Peer Facilitator.',
-      },
-      deliverables: {
-        id: ['MC & Moderator diskusi', 'Koordinasi rundown & pembicara'],
-        en: ['MC & panel moderation', 'Rundown & speaker coordination'],
+        id: 'Berpengalaman memandu acara formal & semi-formal, menyusun rundown konferensi internasional, dan memimpin 7 sub-divisi EXPO Kimia UPI.',
+        en: 'Hosted formal and semi-formal events, designed international conference rundowns, and coordinated 7 sub-divisions for EXPO Kimia UPI.',
       },
       tags: ['MC', 'Moderator', 'Event Lead'],
-      accent: 'butterYellow',
+      contributions: {
+        id: [
+          'Memandu sesi diskusi & mendampingi pembicara di ICoACCE 2026.',
+          'Menyusun book of program, rundown, dan rubrik 5 lomba nasional.',
+          'Peer Facilitator UPI (Yayasan Plan International Indonesia & Kemenpora).',
+        ],
+        en: [
+          'Supported panel discussions and international speakers at ICoACCE 2026.',
+          'Compiled program books, rundowns, and 5 national competition rubrics.',
+          'UPI Peer Facilitator (Plan International Indonesia & Kemenpora).',
+        ],
+      },
+      externalUrl: 'https://drive.google.com/file/d/1oBxdYkjPel_dUOlFf4_PL9Irh0_1Dddd/view',
+      externalLabel: { id: 'ICoACCE ’26', en: 'ICoACCE ’26' },
     },
   ],
 
-  journey: {
-    education: [
+  contentBento: [
+    {
+      id: 'tiktok-bu-viral',
+      featured: true,
+      platform: 'TikTok · @c4151um',
+      views: '321.7K views',
+      title: 'Beasiswa Unggulan 2025',
+      image: '/images/beasiswa-unggulan.jpg',
+      summary: {
+        id: 'Postingan paling ramai di TikTok @c4151um tentang perjalanan Beasiswa Unggulan Kemendikdasmen 2025, menjangkau lebih dari 321.7K penonton.',
+        en: 'Top-performing post on TikTok @c4151um about the 2025 Beasiswa Unggulan journey, reaching over 321.7K views.',
+      },
+      tags: ['Beasiswa', 'Storytelling', '321.7K Views'],
+      url: 'https://www.tiktok.com/@c4151um/photo/7556490037911686421',
+    },
+    {
+      id: 'tiktok-gsa-series',
+      featured: false,
+      platform: 'TikTok · @c4151um',
+      views: '11+ video',
+      title: 'Playlist GSA ’26 & Gemini AI',
+      image: '/images/cafe-lifestyle.jpg',
+      summary: {
+        id: 'Tips produktivitas kuliah pakai Gemini, unboxing welcoming kit Google, hingga hacks LinkedIn.',
+        en: 'College productivity tips using Gemini, Google kit unboxing, and LinkedIn branding hacks.',
+      },
+      tags: ['Google Gemini', 'UGC', 'Tips'],
+      url: 'https://www.tiktok.com/@c4151um/video/7669461866275704085',
+    },
+    {
+      id: 'reel-yesc',
+      featured: false,
+      platform: 'IG Reels · @tsyalykmla',
+      views: '3.4K views',
+      title: 'E-TRACE — YESC 2026 (BRIN)',
+      image: '/images/fpmipa-upi.jpg',
+      summary: {
+        id: 'Video pitch inovasi Energy Tracking & Adaptive Decision Engine untuk kompetisi YESC 2026.',
+        en: 'Innovation pitch Reel introducing E-TRACE for Young Energy Scientist Competition 2026.',
+      },
+      tags: ['Innovation', 'BRIN', 'Pitch Video'],
+      url: 'https://www.instagram.com/tsyalykmla/reel/DcqlxQdPhaY/',
+    },
+    {
+      id: 'reel-top-1',
+      featured: false,
+      platform: 'IG Reels · @tsyalykmla',
+      views: '9.3K views',
+      title: 'Featured Reel · 506 Likes',
+      image: '/images/hero-portrait.jpg',
+      summary: {
+        id: 'Reel dengan views tertinggi di @tsyalykmla.',
+        en: 'Highest-viewed Reel on @tsyalykmla.',
+      },
+      tags: ['Reels', '9.3K Views'],
+      url: 'https://www.instagram.com/tsyalykmla/reel/DbPGkgUP199/',
+    },
+    {
+      id: 'reel-top-2',
+      featured: false,
+      platform: 'IG Reels · @tsyalykmla',
+      views: '7.5K views',
+      title: 'Campus & Lifestyle Reel',
+      image: '/images/kebaya-outdoor.jpg',
+      summary: {
+        id: 'Cerita keseharian kuliah dan visual hangat khas @tsyalykmla.',
+        en: 'Relatable college stories and warm visual pacing.',
+      },
+      tags: ['Lifestyle', '7.5K Views'],
+      url: 'https://www.instagram.com/tsyalykmla/reel/DZ-LcllvcQK/',
+    },
+    {
+      id: 'reel-top-3',
+      featured: false,
+      platform: 'IG Reels · @tsyalykmla',
+      views: '6.7K views',
+      title: 'Education & Productivity Reel',
+      image: '/images/labschool-upi.jpg',
+      summary: {
+        id: 'Konten edukatif dan tips belajar untuk mahasiswa & pelajar.',
+        en: 'Educational tips and study content for students.',
+      },
+      tags: ['Education', '6.7K Views'],
+      url: 'https://www.instagram.com/tsyalykmla/reel/DajhHNGvg7V/',
+    },
+  ],
+
+  skillsTable: {
+    id: [
       {
-        period: 'Sep 2025 – Sekarang',
-        title: 'Universitas Pendidikan Indonesia (UPI)',
-        role: { id: 'S1 Pendidikan Kimia · Bandung', en: 'B.Ed. in Chemistry Education · Bandung' },
-        highlight: 'Awardee Beasiswa Unggulan Kemendikdasmen 2025',
+        category: 'Konten & Kreatif',
+        rows: [
+          {
+            label: 'Produksi & editing',
+            items: [
+              { name: 'CapCut', bold: true },
+              { name: 'Canva', bold: true },
+              { name: 'Content scripting', bold: false },
+              { name: 'Storyboarding', bold: false },
+              { name: 'Short-form pacing', bold: false },
+            ],
+          },
+          {
+            label: 'Brand & AI tools',
+            items: [
+              { name: 'UGC & Endorsement', bold: true },
+              { name: 'Google Gemini', bold: true },
+              { name: 'Copywriting', bold: false },
+              { name: 'Community building', bold: false },
+            ],
+          },
+        ],
       },
       {
-        period: 'Jul 2022 – Jun 2025',
-        title: 'SMA Negeri 1 Sukaresmi',
-        role: { id: 'Peminatan Kimia – Biologi · Cianjur', en: 'Chemistry & Biology Track · Cianjur' },
-        highlight: 'Delegasi OSN Kimia 2024 & Juara II Debat PAI 2024',
+        category: 'Edukasi & Panggung',
+        rows: [
+          {
+            label: 'Pengajaran & inovasi',
+            items: [
+              { name: 'STEM & Chemistry Ed', bold: true },
+              { name: 'Microteaching', bold: true },
+              { name: 'Learning Innovation', bold: false },
+              { name: 'Penulisan HKI', bold: false },
+            ],
+          },
+          {
+            label: 'Acara & komunikasi',
+            items: [
+              { name: 'MC & Moderator', bold: true },
+              { name: 'Workshop AI', bold: true },
+              { name: 'Event Rundown', bold: false },
+              { name: 'Peer Facilitation', bold: false },
+            ],
+          },
+        ],
+      },
+      {
+        category: 'Bahasa & Admin',
+        rows: [
+          {
+            label: 'Bahasa',
+            items: [
+              { name: 'Bahasa Indonesia (UKBI 698 — Sangat Unggul)', bold: true },
+              { name: 'English (Intermediate)', bold: false },
+            ],
+          },
+          {
+            label: 'Produktivitas',
+            items: [
+              { name: 'Microsoft Office', bold: true },
+              { name: 'Google Workspace', bold: true },
+              { name: 'Pelaporan terstruktur', bold: false },
+            ],
+          },
+        ],
       },
     ],
-    experience: [
+    en: [
       {
-        period: 'Apr 2026 – Agu 2026',
-        org: 'Google Indonesia',
-        role: 'Google Student Ambassador (Tier Gemini Rising Star)',
-        desc: {
-          id: 'Mengenalkan Gemini AI di kampus lewat konten kreatif dan workshop untuk mahasiswa.',
-          en: 'Introduced Gemini AI on campus through creative content and student workshops.',
-        },
+        category: 'Content & Creative',
+        rows: [
+          {
+            label: 'Production & editing',
+            items: [
+              { name: 'CapCut', bold: true },
+              { name: 'Canva', bold: true },
+              { name: 'Content scripting', bold: false },
+              { name: 'Storyboarding', bold: false },
+              { name: 'Short-form pacing', bold: false },
+            ],
+          },
+          {
+            label: 'Brand & AI tools',
+            items: [
+              { name: 'UGC & Endorsement', bold: true },
+              { name: 'Google Gemini', bold: true },
+              { name: 'Copywriting', bold: false },
+              { name: 'Community building', bold: false },
+            ],
+          },
+        ],
       },
       {
-        period: 'Jun 2026 – Sekarang',
-        org: 'BEM KEMA FPMIPA UPI',
-        role: 'Staff Bidang Akademik dan Profesi',
-        desc: {
-          id: 'Mengelola info lomba & karier serta membuat program persiapan pasca-kampus.',
-          en: 'Shared competition & career updates and ran post-campus readiness programs.',
-        },
+        category: 'Education & Stage',
+        rows: [
+          {
+            label: 'Teaching & innovation',
+            items: [
+              { name: 'STEM & Chemistry Ed', bold: true },
+              { name: 'Microteaching', bold: true },
+              { name: 'Learning Innovation', bold: false },
+              { name: 'HKI documentation', bold: false },
+            ],
+          },
+          {
+            label: 'Events & speaking',
+            items: [
+              { name: 'MC & Moderator', bold: true },
+              { name: 'AI Workshops', bold: true },
+              { name: 'Event Rundowns', bold: false },
+              { name: 'Peer Facilitation', bold: false },
+            ],
+          },
+        ],
       },
       {
-        period: 'Jun 2026 – Sekarang',
-        org: 'Rumah Prestasi FPMIPA UPI',
-        role: 'Staff Departemen Penalaran dan Literasi',
-        desc: {
-          id: 'Mendampingi pembinaan Pilmapres fakultas dan latihan debat NUDC & KDMI.',
-          en: 'Coordinated Pilmapres mentoring and NUDC/KDMI debate training.',
-        },
-      },
-      {
-        period: 'Apr 2026 – Sekarang',
-        org: 'EXPO Kimia UPI 2026 (BEM HMK)',
-        role: 'Wakil Koordinator Divisi Acara',
-        desc: {
-          id: 'Menyusun konsep acara, rubrik juri 5 cabang lomba nasional, dan mengoordinasikan 7 sub-divisi.',
-          en: 'Planned event concepts, 5 national competition rubrics, and coordinated 7 sub-divisions.',
-        },
-      },
-      {
-        period: 'Jun 2026',
-        org: 'ICoACCE FPMIPA UPI',
-        role: 'Committee Member (International Conference)',
-        desc: {
-          id: 'Menyusun book of program, abstrak internasional, rundown, dan mendampingi moderator.',
-          en: 'Compiled abstract books, timed rundowns, and supported conference moderators.',
-        },
-      },
-      {
-        period: 'Agu 2025 – Sep 2026',
-        org: 'Forum Mahasiswa Cianjur UPI',
-        role: 'Ketua Angkatan 2025',
-        desc: {
-          id: 'Mengoordinasikan partisipasi angkatan dan komunikasi internal forum.',
-          en: 'Led cohort coordination and internal forum communication.',
-        },
+        category: 'Language & Admin',
+        rows: [
+          {
+            label: 'Languages',
+            items: [
+              { name: 'Indonesian (UKBI 698 — Superior)', bold: true },
+              { name: 'English (Intermediate)', bold: false },
+            ],
+          },
+          {
+            label: 'Productivity',
+            items: [
+              { name: 'Microsoft Office', bold: true },
+              { name: 'Google Workspace', bold: true },
+              { name: 'Structured reporting', bold: false },
+            ],
+          },
+        ],
       },
     ],
   },
-
-  gallerySlots: [
-    {
-      id: 'gal-1',
-      image: '/images/learning-innovation-impact.jpg',
-      title: '1st Place Learning Innovation',
-      caption: 'IMPACT 2026 · UMRAH',
-      tint: 'bg-blush border-softPink',
-      rotate: '-rotate-2',
-      slotNumber: '01',
-    },
-    {
-      id: 'gal-2',
-      image: '/images/beasiswa-unggulan.jpg',
-      title: 'Beasiswa Unggulan ’25',
-      caption: 'Kemendikdasmen · Batch III',
-      tint: 'bg-skyMist border-powderBlue',
-      rotate: 'rotate-2',
-      slotNumber: '02',
-    },
-    {
-      id: 'gal-3',
-      image: '/images/cafe-lifestyle.jpg',
-      title: 'Content & Lifestyle',
-      caption: '@tsyalykmla',
-      tint: 'bg-butterYellow/60 border-butterYellow',
-      rotate: '-rotate-3',
-      slotNumber: '03',
-    },
-    {
-      id: 'gal-4',
-      image: '/images/fpmipa-upi.jpg',
-      title: 'FPMIPA UPI',
-      caption: 'BEM KEMA & Rumah Prestasi',
-      tint: 'bg-cream border-kraft',
-      rotate: 'rotate-2',
-      slotNumber: '04',
-    },
-    {
-      id: 'gal-5',
-      image: '/images/labschool-upi.jpg',
-      title: 'Teaching & Microteaching',
-      caption: 'SMA Labschool UPI',
-      tint: 'bg-blush border-softPink',
-      rotate: '-rotate-1',
-      slotNumber: '05',
-    },
-    {
-      id: 'gal-6',
-      image: '/images/kebaya-outdoor.jpg',
-      title: 'Formal & Cultural',
-      caption: 'Bandung, Indonesia',
-      tint: 'bg-skyMist border-powderBlue',
-      rotate: 'rotate-3',
-      slotNumber: '06',
-    },
-  ],
 
   certificates: [
     {
@@ -516,7 +533,7 @@ export const PORTFOLIO_DATA = {
     {
       id: 'cert-gsa',
       category: 'ai',
-      title: 'Google Student Ambassador Class of 2026 (Graduation)',
+      title: 'Google Student Ambassador Class of 2026',
       issuer: 'Google Indonesia · GSAID260142',
       date: '26 Agu 2026',
       url: 'https://drive.google.com/file/d/1mVvbHbMItHQIgE3tndg6QP-HznEmJh6t/view',
@@ -532,7 +549,7 @@ export const PORTFOLIO_DATA = {
     {
       id: 'cert-google-tools',
       category: 'ai',
-      title: 'Next-Level Google Tools Hacks & Must Have Google Certification',
+      title: 'Next-Level Google Tools Hacks & Certification',
       issuer: 'Google for Education',
       date: '6 & 10 Apr 2026',
       url: 'https://drive.google.com/file/d/1qElqBHFESvRQinpRT69qeyxZvqukvIqX/view',
@@ -540,7 +557,7 @@ export const PORTFOLIO_DATA = {
     {
       id: 'cert-plan-ai',
       category: 'ai',
-      title: 'Training “Berinovasi dengan AI” (15 Learning Hours)',
+      title: 'Training “Berinovasi dengan AI” (15 Jam)',
       issuer: 'Yayasan Plan International Indonesia & Kemenpora',
       date: '18 Mar 2026',
       url: 'https://drive.google.com/file/d/119dl0hHnZ3Qpr-zEheqqQrKkEWFAvUdq/view',
@@ -556,7 +573,7 @@ export const PORTFOLIO_DATA = {
     {
       id: 'cert-peer-fac',
       category: 'leadership',
-      title: 'E-Certificate Peer Facilitator UPI',
+      title: 'Peer Facilitator UPI',
       issuer: 'Yayasan Plan International Indonesia & Kemenpora',
       date: '16 Apr 2026',
       url: 'https://drive.google.com/file/d/1AzUBpTvHIO9AHbgi_PZx8MJzDos4iz62/view',
@@ -572,7 +589,7 @@ export const PORTFOLIO_DATA = {
     {
       id: 'cert-arduino',
       category: 'leadership',
-      title: 'Organizer — Fabrication Lab Education Workshop Arduino',
+      title: 'Organizer — Fabrication Lab Workshop Arduino',
       issuer: 'Chemistry & Chemistry Education FPMIPA UPI',
       date: '4 Feb 2026',
       url: 'https://drive.google.com/file/d/1A4FPnTc9FXfBJTFbpMfYD26AKVvj-2MA/view',
@@ -586,4 +603,77 @@ export const PORTFOLIO_DATA = {
       url: 'https://drive.google.com/file/d/1YgJdxspGI6Lz-v7tlJNshyPN7F1T-Lxt/view',
     },
   ],
+
+  journey: {
+    education: [
+      {
+        period: 'Sep 2025 – Sekarang',
+        org: 'Universitas Pendidikan Indonesia (UPI)',
+        role: { id: 'S1 Pendidikan Kimia · Bandung', en: 'B.Ed. Chemistry Education · Bandung' },
+        note: { id: 'Awardee Beasiswa Unggulan Kemendikdasmen 2025', en: '2025 Beasiswa Unggulan Awardee' },
+      },
+      {
+        period: 'Jul 2022 – Jun 2025',
+        org: 'SMA Negeri 1 Sukaresmi',
+        role: { id: 'Peminatan Kimia – Biologi · Cianjur', en: 'Chemistry & Biology Track · Cianjur' },
+        note: { id: 'Delegasi OSN Kimia 2024 · Juara II Debat PAI 2024', en: 'OSN Chemistry 2024 Delegate · 2nd Place PAI Debate' },
+      },
+    ],
+    experience: [
+      {
+        period: 'Apr – Agu 2026',
+        org: 'Google Indonesia',
+        role: 'Google Student Ambassador (Tier Gemini Rising Star)',
+        desc: {
+          id: 'Mengenalkan Gemini AI di kampus lewat konten Reels/TikTok dan workshop mahasiswa.',
+          en: 'Introduced Gemini AI on campus via Reels/TikTok content and student workshops.',
+        },
+      },
+      {
+        period: 'Jun 2026 – Sekarang',
+        org: 'BEM KEMA FPMIPA UPI',
+        role: 'Staff Bidang Akademik dan Profesi',
+        desc: {
+          id: 'Mengelola informasi lomba & karier serta program persiapan pasca-kampus.',
+          en: 'Shared competition & career opportunities and post-campus prep programs.',
+        },
+      },
+      {
+        period: 'Jun 2026 – Sekarang',
+        org: 'Rumah Prestasi FPMIPA UPI',
+        role: 'Staff Departemen Penalaran dan Literasi',
+        desc: {
+          id: 'Mendampingi pembinaan Pilmapres fakultas dan latihan debat NUDC/KDMI.',
+          en: 'Supported Pilmapres mentoring and NUDC/KDMI debate training.',
+        },
+      },
+      {
+        period: 'Apr 2026 – Sekarang',
+        org: 'EXPO Kimia UPI 2026',
+        role: 'Wakil Koordinator Divisi Acara',
+        desc: {
+          id: 'Menyusun konsep acara, rubrik 5 lomba nasional, dan mengoordinasikan 7 sub-divisi.',
+          en: 'Planned event concepts, 5 national competition rubrics, and 7 sub-divisions.',
+        },
+      },
+      {
+        period: 'Jun 2026',
+        org: 'ICoACCE FPMIPA UPI',
+        role: 'Committee Member',
+        desc: {
+          id: 'Menyusun book of program, abstrak internasional, rundown, dan mendampingi moderator.',
+          en: 'Compiled abstract books, timed rundowns, and supported moderators.',
+        },
+      },
+      {
+        period: 'Agu 2025 – Sep 2026',
+        org: 'Forum Mahasiswa Cianjur UPI',
+        role: 'Ketua Angkatan 2025',
+        desc: {
+          id: 'Mengoordinasikan kegiatan angkatan dan komunikasi internal forum.',
+          en: 'Led cohort coordination and internal forum communication.',
+        },
+      },
+    ],
+  },
 };

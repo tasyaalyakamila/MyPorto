@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { Play, Pause, Volume2, VolumeX, Music } from 'lucide-react';
 
-// Gentle warm Rhodes-style lo-fi chord progression (Fmaj7 -> Em7 -> Dm7 -> Cmaj7)
+// Soft warm ambient chord progression (Fmaj7 -> Em7 -> Dm7 -> Cmaj7)
 const CHORDS = [
-  [174.61, 220.0, 261.63, 329.63], // Fmaj7
-  [164.81, 196.0, 246.94, 293.66], // Em7
-  [146.83, 174.61, 220.0, 261.63], // Dm7
-  [130.81, 164.81, 196.0, 246.94], // Cmaj7
+  [174.61, 220.0, 261.63, 329.63],
+  [164.81, 196.0, 246.94, 293.66],
+  [146.83, 174.61, 220.0, 261.63],
+  [130.81, 164.81, 196.0, 246.94],
 ];
 
 export default function MusicPlayer({ lang }) {
@@ -17,7 +17,7 @@ export default function MusicPlayer({ lang }) {
   const timerRef = useRef(null);
   const chordIdxRef = useRef(0);
 
-  const playChord = (ctx, masterGain, freqs) => {
+  const playChord = (ctx, target, freqs) => {
     const now = ctx.currentTime;
     freqs.forEach((freq, i) => {
       const osc = ctx.createOscillator();
@@ -30,7 +30,7 @@ export default function MusicPlayer({ lang }) {
       gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.4);
 
       osc.connect(gain);
-      gain.connect(masterGain);
+      gain.connect(target);
 
       osc.start(now + i * 0.04);
       osc.stop(now + 3.5);
@@ -57,9 +57,7 @@ export default function MusicPlayer({ lang }) {
     }
 
     const ctx = ctxRef.current;
-    if (ctx.state === 'suspended') {
-      ctx.resume();
-    }
+    if (ctx.state === 'suspended') ctx.resume();
 
     playChord(ctx, ctx._filter, CHORDS[chordIdxRef.current]);
     timerRef.current = setInterval(() => {
@@ -78,10 +76,7 @@ export default function MusicPlayer({ lang }) {
     setPlaying(false);
   };
 
-  const togglePlay = () => {
-    if (playing) stopMusic();
-    else startMusic();
-  };
+  const togglePlay = () => (playing ? stopMusic() : startMusic());
 
   const toggleMute = () => {
     const next = !muted;
@@ -103,40 +98,30 @@ export default function MusicPlayer({ lang }) {
   }, []);
 
   return (
-    <div className="fixed bottom-4 left-4 z-40 sm:bottom-6 sm:left-6">
-      <div className="flex items-center gap-2.5 rounded-full border border-mist bg-ivory/90 px-3.5 py-2 backdrop-blur-md soft-tabbar-shadow">
+    <div className="fixed bottom-4 right-4 z-40">
+      <div className="flex items-center gap-2 rounded-full border border-mist bg-canvas/90 px-2.5 py-1.5 backdrop-blur-md shadow-[0_10px_28px_-10px_rgba(27,22,17,0.18)]">
         <button
           type="button"
           onClick={togglePlay}
-          aria-label={playing ? 'Pause ambient music' : 'Play ambient music'}
-          className="flex h-8 w-8 items-center justify-center rounded-full bg-roseAccent text-white shadow-sm transition-transform hover:scale-105 active:scale-95"
+          aria-label={playing ? 'Pause music' : 'Play music'}
+          className="flex h-7 w-7 items-center justify-center rounded-full bg-accent text-white transition-transform hover:scale-105 active:scale-95"
         >
-          {playing ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5 ml-0.5" />}
+          {playing ? <Pause className="h-3 w-3" /> : <Play className="h-3 w-3 ml-0.5" />}
         </button>
 
-        <div className="flex items-center gap-2 pr-1">
+        <div className="flex items-center gap-1.5 pr-1">
           {playing ? (
-            <div className="flex h-3.5 items-end gap-0.5" aria-hidden="true">
-              <span className="eq-bar h-3 w-0.5 rounded-full bg-roseAccent" style={{ animationDelay: '0s' }} />
-              <span className="eq-bar h-3.5 w-0.5 rounded-full bg-roseAccent" style={{ animationDelay: '0.2s' }} />
-              <span className="eq-bar h-2.5 w-0.5 rounded-full bg-roseAccent" style={{ animationDelay: '0.4s' }} />
+            <div className="flex h-3 items-end gap-0.5" aria-hidden="true">
+              <span className="eq-bar h-2.5 w-0.5 rounded-full bg-accent" style={{ animationDelay: '0s' }} />
+              <span className="eq-bar h-3 w-0.5 rounded-full bg-accent" style={{ animationDelay: '0.2s' }} />
+              <span className="eq-bar h-2 w-0.5 rounded-full bg-accent" style={{ animationDelay: '0.4s' }} />
             </div>
           ) : (
-            <Music className="h-3.5 w-3.5 text-inkMuted" />
+            <Music className="h-3 w-3 text-hint" />
           )}
-
-          <div className="leading-tight">
-            <p className="text-[11px] font-semibold text-espresso">
-              {playing
-                ? 'Warm Lo-Fi'
-                : lang === 'id'
-                ? 'Putar Musik'
-                : 'Play Music'}
-            </p>
-            <p className="text-[9px] text-inkMuted">
-              {playing ? 'Ambient · Chords' : 'Click to listen'}
-            </p>
-          </div>
+          <span className="text-[11px] font-medium text-ink">
+            {playing ? 'Lo-Fi' : lang === 'id' ? 'Musik' : 'Music'}
+          </span>
         </div>
 
         {playing && (
@@ -144,9 +129,9 @@ export default function MusicPlayer({ lang }) {
             type="button"
             onClick={toggleMute}
             aria-label={muted ? 'Unmute' : 'Mute'}
-            className="flex h-7 w-7 items-center justify-center rounded-full border border-mist bg-white text-inkMuted transition-colors hover:text-espresso"
+            className="flex h-6 w-6 items-center justify-center rounded-full text-hint hover:bg-ice hover:text-ink"
           >
-            {muted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
+            {muted ? <VolumeX className="h-3 w-3" /> : <Volume2 className="h-3 w-3" />}
           </button>
         )}
       </div>
