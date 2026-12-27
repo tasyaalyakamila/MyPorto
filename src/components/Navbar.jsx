@@ -33,10 +33,9 @@ export default function Navbar({ lang, setLang, activeSection, onNavigate }) {
         <button
           type="button"
           onClick={() => handleNav('top')}
-          className="text-base font-bold tracking-tight text-ink sm:text-[17px]"
+          className="text-sm font-bold tracking-tight text-ink sm:text-[16px]"
         >
-          {PORTFOLIO_DATA.profile.firstName}{' '}
-          <span className="text-accent">{PORTFOLIO_DATA.profile.lastName}</span>
+          Tasya Alya <span className="text-accent">Kamila</span>
         </button>
 
         {/* Center text links with subtle warm cream active pill */}

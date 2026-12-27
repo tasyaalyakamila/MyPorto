@@ -104,9 +104,9 @@ export default function Hero({ lang, onNavigate }) {
           initial={{ opacity: 1, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, ease: [0.05, 0.7, 0.1, 1] }}
-          className="text-center font-sans text-[clamp(2.6rem,9.5vw,8rem)] font-extrabold uppercase leading-[0.9] tracking-[-0.045em] text-ink select-none"
+          className="text-center font-sans text-[clamp(2.15rem,6.6vw,5.9rem)] font-extrabold uppercase leading-[0.94] tracking-[-0.04em] text-ink select-none"
         >
-          <span>TASYA </span>
+          <span>TASYA ALYA </span>
           <span className="text-gradient-brand">KAMILA</span>
         </motion.h1>
 
