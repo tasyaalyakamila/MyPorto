@@ -38,13 +38,13 @@ export const PORTFOLIO_DATA = {
 
   hero: {
     id: {
-      roleLine: 'Content Creator, MC & Moderator, Learning Innovator',
+      roleLine: 'Content Creator, AI & Tech Enthusiast, MC & Moderator',
       subLine: 'Pendidikan Kimia, Universitas Pendidikan Indonesia. Bandung.',
       ctaPrimary: 'Lihat karya',
       ctaSecondary: 'Kirim pesan',
     },
     en: {
-      roleLine: 'Content Creator, MC & Moderator, Learning Innovator',
+      roleLine: 'Content Creator, AI & Tech Enthusiast, MC & Moderator',
       subLine: 'Chemistry Education, Universitas Pendidikan Indonesia. Bandung.',
       ctaPrimary: 'View works',
       ctaSecondary: 'Send message',
@@ -79,10 +79,10 @@ export const PORTFOLIO_DATA = {
 
   about: {
     id: {
-      headingLine1: 'Edukasi yang jelas,',
-      headingLine2: 'cerita yang jujur.',
-      p1: 'Saya Tasya Alya Kamila, mahasiswi Pendidikan Kimia di Universitas Pendidikan Indonesia (UPI). Di luar kelas, saya aktif membuat konten edukasi dan lifestyle di Instagram (@tsyalykmla) serta TikTok (@c4151um), sekaligus menjadi MC dan moderator di berbagai acara kampus.',
-      p2: 'Sebelumnya saya menjadi Google Student Ambassador Class of 2026 (Gemini Rising Star) dan menerima Beasiswa Unggulan Kemendikdasmen 2025. Buat saya, materi sains atau teknologi akan lebih mudah diterima kalau dikemas rapi, ringan, dan relevan.',
+      headingLine1: 'Kimia di kampus,',
+      headingLine2: 'AI & cerita di layar.',
+      p1: 'Halo, saya Tasya Alya Kamila, mahasiswi Pendidikan Kimia di Universitas Pendidikan Indonesia (UPI) yang senang mengulik AI dan teknologi digital untuk belajar sehari-hari. Lewat Instagram (@tsyalykmla) dan TikTok (@c4151um), saya rutin berbagi eksperimen tools AI, tips kuliah, dan keseharian kampus dalam format video pendek.',
+      p2: 'Tahun 2026 saya lulus sebagai Google Student Ambassador (Gemini Rising Star) dan memandu berbagai workshop AI di kampus, sembari menjalani studi sebagai penerima Beasiswa Unggulan 2025. Di luar layar, saya aktif memandu seminar, forum mahasiswa, hingga konferensi sebagai MC dan moderator.',
       stats: [
         { target: 5, suffix: '.2K+', label: 'Followers gabungan IG & TikTok', accent: false },
         { target: 81, suffix: '.5K', label: 'Likes TikTok @c4151um', accent: false },
@@ -91,10 +91,10 @@ export const PORTFOLIO_DATA = {
       ],
     },
     en: {
-      headingLine1: 'Clear education,',
-      headingLine2: 'honest storytelling.',
-      p1: 'I’m Tasya Alya Kamila, a Chemistry Education student at Universitas Pendidikan Indonesia (UPI). Outside the lab, I create education and lifestyle content on Instagram (@tsyalykmla) and TikTok (@c4151um), and host events as an MC and moderator.',
-      p2: 'I graduated as a Google Student Ambassador Class of 2026 (Gemini Rising Star) and received the 2025 Beasiswa Unggulan scholarship. Science and tech land better when they’re explained simply, visually, and honestly.',
+      headingLine1: 'Chemistry in the lab,',
+      headingLine2: 'AI & stories on screen.',
+      p1: 'Hi, I’m Tasya Alya Kamila. I study Chemistry Education at Universitas Pendidikan Indonesia (UPI) and spend much of my time exploring how AI and everyday tech make learning less intimidating. On Instagram (@tsyalykmla) and TikTok (@c4151um), I turn AI tools, study workflows, and college life into short videos students can put to work right away.',
+      p2: 'In 2026, I graduated as a Google Student Ambassador (Gemini Rising Star), leading campus AI workshops alongside my studies as a 2025 Beasiswa Unggulan awardee. Away from my desk, I’m usually on stage hosting seminars, student forums, and conferences as an MC and moderator.',
       stats: [
         { target: 5, suffix: '.2K+', label: 'Combined IG & TikTok followers', accent: false },
         { target: 81, suffix: '.5K', label: 'TikTok likes on @c4151um', accent: false },
