@@ -82,7 +82,7 @@ export const PORTFOLIO_DATA = {
       headingLine1: 'Kimia di kampus,',
       headingLine2: 'AI & cerita di layar.',
       p1: 'Halo, saya Tasya Alya Kamila, mahasiswi Pendidikan Kimia di Universitas Pendidikan Indonesia (UPI) yang senang mengulik AI dan teknologi digital untuk belajar sehari-hari. Lewat Instagram (@tsyalykmla) dan TikTok (@c4151um), saya rutin berbagi eksperimen tools AI, tips kuliah, dan keseharian kampus dalam format video pendek.',
-      p2: 'Tahun 2026 saya lulus sebagai Google Student Ambassador (Gemini Rising Star) dan memandu berbagai workshop AI di kampus, sembari menjalani studi sebagai penerima Beasiswa Unggulan 2025. Di luar layar, saya aktif memandu seminar, forum mahasiswa, hingga konferensi sebagai MC dan moderator.',
+      p2: 'Tahun 2026 saya lulus sebagai Google Student Ambassador (Gemini Rising Star) dan memandu workshop AI di kampus sebagai penerima Beasiswa Unggulan 2025. Di jalur kompetisi, saya meraih Juara 1 Learning Innovation (IMPACT 2026), Juara 1 Microteaching Nasional (Eduforia 2026), serta Juara 2 (Medali Perak) PKM-VGK AMLI 2026 dengan karya video STEM yang sudah tercatat HKI. Di luar itu, saya aktif memandu seminar, forum mahasiswa, hingga konferensi sebagai MC dan moderator.',
       stats: [
         { target: 5, suffix: '.2K+', label: 'Followers gabungan IG & TikTok', accent: false },
         { target: 81, suffix: '.5K', label: 'Likes TikTok @c4151um', accent: false },
@@ -94,7 +94,7 @@ export const PORTFOLIO_DATA = {
       headingLine1: 'Chemistry in the lab,',
       headingLine2: 'AI & stories on screen.',
       p1: 'Hi, I’m Tasya Alya Kamila. I study Chemistry Education at Universitas Pendidikan Indonesia (UPI) and spend much of my time exploring how AI and everyday tech make learning less intimidating. On Instagram (@tsyalykmla) and TikTok (@c4151um), I turn AI tools, study workflows, and college life into short videos students can put to work right away.',
-      p2: 'In 2026, I graduated as a Google Student Ambassador (Gemini Rising Star), leading campus AI workshops alongside my studies as a 2025 Beasiswa Unggulan awardee. Away from my desk, I’m usually on stage hosting seminars, student forums, and conferences as an MC and moderator.',
+      p2: 'In 2026, I graduated as a Google Student Ambassador (Gemini Rising Star), leading campus AI workshops alongside my studies as a 2025 Beasiswa Unggulan awardee. Along the way, I won 1st Place in Learning Innovation (IMPACT 2026), 1st Place in National Microteaching (Eduforia 2026), and 2nd Place (Silver Medal) in PKM-VGK AMLI 2026 for a STEM video now registered under Indonesian copyright (HKI). Away from my desk, I’m usually on stage hosting seminars, student forums, and conferences as an MC and moderator.',
       stats: [
         { target: 5, suffix: '.2K+', label: 'Combined IG & TikTok followers', accent: false },
         { target: 81, suffix: '.5K', label: 'TikTok likes on @c4151um', accent: false },
